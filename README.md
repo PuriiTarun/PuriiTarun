@@ -24,45 +24,55 @@ Outside of university, I'm the founder of **Vealth Media**, where I lead digital
 
 ### A little more about me
 
-**[JSON](profile/profile.json)** &nbsp;·&nbsp; [Kotlin](profile/Developer.kt) &nbsp;·&nbsp; [Python](profile/developer.py) &nbsp;·&nbsp; [Java](profile/Developer.java) &nbsp;·&nbsp; [C#](profile/Developer.cs) &nbsp;·&nbsp; [C](profile/developer.c) &nbsp;·&nbsp; [JavaScript](profile/developer.js) &nbsp;·&nbsp; [SQL](profile/developer.sql) &nbsp;·&nbsp; [HTML](profile/developer.html) &nbsp;·&nbsp; [CSS](profile/style.css)
+```kotlin
+object Tarun {
+    val name = "Tarun Puri"
+    val location = "Edmonton, Alberta, Canada"
 
-```json
-{
-  "name": "Tarun Puri",
-  "location": "Edmonton, Alberta, Canada",
-  "education": {
-    "university": "MacEwan University",
-    "degree": "BSc Computer Science",
-    "specialization": "System and Information Security",
-    "minor": "Cybersecurity Studies"
-  },
-  "languages": ["Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS"],
-  "technologies": {
-    "mobile": ["Android", "Jetpack Compose"],
-    "backend": ["REST APIs", "Supabase", "PostgreSQL", "SQL Server"],
-    "security": ["TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC"],
-    "testing": ["pytest", "JavaScript tests"],
-    "tools": ["Git", "GitHub", "Bash", "PowerShell"],
-    "systems": ["Windows", "Linux", "macOS"]
-  },
-  "projects": {
-    "DomainGuard": "Domain security diagnostics",
-    "DeferWiz": "Android exam deferral platform"
-  },
-  "experience": {
-    "VealthMedia": "Founder & Creative Director",
-    "freelance": "Python bots and automation"
-  },
-  "credentials": ["Oracle Cloud Infrastructure Architect Associate", "Microsoft Applied Skills: Entra identities and access", "Cisco Junior Cybersecurity Analyst Career Path", "Fortinet NSE 1"],
-  "currentlyBuilding": "DomainGuard",
-  "interests": ["Secure software", "Android", "Networking", "Automation"],
-  "learning": ["Cloud infrastructure", "Identity and access management"],
-  "openTo": ["Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support"],
-  "workLocation": ["Edmonton", "Remote within Canada"]
+    object Education {
+        val university = "MacEwan University"
+        val degree = "BSc Computer Science"
+        val specialization = "System and Information Security"
+        val minor = "Cybersecurity Studies"
+    }
+
+    val languages = listOf("Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS")
+
+    object Stack {
+        val mobile   = listOf("Android", "Jetpack Compose")
+        val backend  = listOf("REST APIs", "Supabase", "PostgreSQL", "SQL Server")
+        val security = listOf("TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC")
+        val testing  = listOf("pytest", "JavaScript tests")
+        val tools    = listOf("Git", "GitHub", "Bash", "PowerShell")
+        val systems  = listOf("Windows", "Linux", "macOS")
+    }
+
+    val projects = mapOf(
+        "DomainGuard" to "Domain security diagnostics",
+        "DeferWiz" to "Android exam deferral platform"
+    )
+
+    val experience = mapOf(
+        "Vealth Media" to "Founder & Creative Director",
+        "Freelance" to "Python bots and automation"
+    )
+
+    val credentials = listOf(
+        "Oracle Cloud Infrastructure Architect Associate",
+        "Microsoft Applied Skills: Entra identities and access",
+        "Cisco Junior Cybersecurity Analyst Career Path",
+        "Fortinet NSE 1"
+    )
+
+    val currentlyBuilding = "DomainGuard"
+    val interests = listOf("Secure software", "Android", "Networking", "Automation")
+    val learning = listOf("Cloud infrastructure", "Identity and access management")
+    val openTo = listOf("Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support")
+    val workLocation = listOf("Edmonton", "Remote within Canada")
+
+    fun connect() = "Let's build something useful."
 }
 ```
-
-<sub>Explore the same developer profile in different languages using the source-file links above.</sub>
 
 I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
 
