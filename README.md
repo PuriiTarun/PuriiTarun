@@ -1,157 +1,109 @@
-
-<h1 align="center">Tarun Puri</h1>
-
 <p align="center">
-  <strong>COMPUTER SCIENCE &nbsp;·&nbsp; CYBERSECURITY &nbsp;·&nbsp; SOFTWARE DEVELOPMENT</strong>
+  <img src="./assets/header.svg" alt="Tarun Puri | Software development and cybersecurity" width="100%">
 </p>
 
 <p align="center">
-  Third-year Computer Science student at <strong>MacEwan University</strong><br>
-  System and Information Security Major &nbsp;|&nbsp; Cybersecurity Studies Minor<br>
-  Edmonton, Alberta, Canada
+  <a href="https://www.linkedin.com/in/purit/"><img height="26" src="https://img.shields.io/badge/LinkedIn-0e76a8?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:tarun1puri@gmail.com"><img height="26" src="https://img.shields.io/badge/Email-263b50?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Send me an email"></a>
 </p>
 
 <p align="center">
-  <a href="mailto:tarun1puri@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-CONTACT-262626?style=for-the-badge&labelColor=111111&logo=gmail&logoColor=white" alt="Email">
+  <a href="https://github.com/PuriiTarun?tab=followers"><img src="https://img.shields.io/github/followers/PuriiTarun?style=flat-square&amp;logo=github&amp;logoColor=8cc9ef&amp;label=Followers&amp;labelColor=101827&amp;color=237b83&amp;cacheSeconds=300" alt="GitHub followers"></a>
+  <a href="https://github.com/PuriiTarun?tab=repositories"><img src="https://img.shields.io/github/stars/PuriiTarun?style=flat-square&amp;logo=github&amp;logoColor=8cc9ef&amp;label=Stars%20earned&amp;labelColor=101827&amp;color=237b83&amp;cacheSeconds=300" alt="GitHub stars earned"></a>
+  <a href="https://github.com/PuriiTarun?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPuriiTarun&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;logo=github&amp;logoColor=8cc9ef&amp;labelColor=101827&amp;color=237b83&amp;cacheSeconds=300" alt="Public repositories"></a>
+</p>
+
+## Hi there 👋
+
+I'm a Computer Science student at **MacEwan University** in Edmonton, Alberta, specializing in System and Information Security with a minor in Cybersecurity Studies.
+
+I like building tools that make complicated technical problems easier to understand and solve. My projects range from native Android applications to Python-based security diagnostics, with an emphasis on authentication, reliable software and practical user experiences.
+
+Outside of university, I'm the founder of **Vealth Media**, where I lead digital projects and work directly with clients, from understanding their requirements to delivering the finished work.
+
+### A little more about me
+
+```kotlin
+object Tarun {
+    val languages = listOf("Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL")
+
+    val stack = mapOf(
+        "mobile"   to listOf("Android", "Jetpack Compose"),
+        "backend"  to listOf("REST APIs", "Supabase", "PostgreSQL"),
+        "security" to listOf("Authentication", "DNS", "TLS"),
+        "testing"  to listOf("pytest", "Automated testing")
+    )
+
+    val building = "DomainGuard"
+    val interests = listOf("Secure software", "Networking", "Automation")
+    val learning = listOf("Cloud infrastructure", "Identity and access management")
+}
+```
+
+I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
+
+## What I've built
+
+### [DomainGuard](https://github.com/PuriiTarun/DomainGuard) · Domain security diagnostics
+
+<a href="https://github.com/PuriiTarun/DomainGuard"><img align="right" width="195" src="./assets/projects/domainguard.svg" alt="DomainGuard test results and Python coverage; see verification workflow"></a>
+
+A Python-powered diagnostic tool for DNS, website and email security configurations, with a CLI, web interface and actionable reports.
+
+**Built with:** Python, JavaScript, HTML/CSS, pytest, DNS and TLS.
+
+[**Source code**](https://github.com/PuriiTarun/DomainGuard) · [**Live demo**](https://domainguard-check.vercel.app/) (DNS and email checks)
+
+<sub>Verification: [GitHub Actions](https://github.com/PuriiTarun/PuriiTarun/actions/workflows/domainguard-card.yml). Initial baseline: November 27, 2026.</sub>
+
+### DeferWiz · Android exam deferral platform
+
+<img align="right" width="195" src="./assets/projects/deferwiz.svg" alt="Second place out of 32 teams at the MacEwan software engineering competition">
+
+A native Android team project that simplifies academic exam deferrals, with role-based workflows, two-factor authentication and real-time updates.
+
+**Built with:** Kotlin, Jetpack Compose, Supabase and PostgreSQL.
+
+**Recognition:** 2nd of 32 teams at MacEwan's software engineering competition.
+
+## My toolbox
+
+**Programming languages**
+
+[![Kotlin, Python, Java, C sharp, C, JavaScript, HTML and CSS](https://skillicons.dev/icons?i=kotlin,python,java,cs,c,js,html,css&perline=8)](https://skillicons.dev)
+
+**Development, databases and version control**
+
+[![Android Studio, .NET, PostgreSQL, Supabase, Git, GitHub, Visual Studio and Linux](https://skillicons.dev/icons?i=androidstudio,dotnet,postgres,supabase,git,github,visualstudio,linux&perline=8)](https://skillicons.dev)
+
+**Also working with:** SQL, SQL Server, pytest, Bash and PowerShell.
+
+## Certifications & learning
+
+- **Oracle:** Cloud Infrastructure Architect Associate
+- **Microsoft:** Applied Skills in Microsoft Entra identities and access
+- **Cisco:** Junior Cybersecurity Analyst Career Path
+- **Fortinet:** NSE 1
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/PuriiTarun">
+    <img src="https://streak-stats.demolab.com/?user=PuriiTarun&amp;theme=dark&amp;background=101827&amp;border=34485e&amp;ring=65d5f4&amp;fire=59e4b0&amp;currStreakLabel=78e2c0&amp;sideLabels=b6c7db&amp;dates=a4b5c8&amp;currStreakNum=f0f6fc&amp;sideNums=f0f6fc&amp;stroke=34485e" alt="GitHub contribution streak" width="490">
   </a>
-  <a href="https://www.linkedin.com/in/purit/">
-    <img src="https://img.shields.io/badge/LINKEDIN-CONNECT-262626?style=for-the-badge&labelColor=111111&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
 </p>
 
----
-
-
-## 01 / About
-
-I'm a third-year Computer Science student at **MacEwan University**, specializing in **System and Information Security** with a minor in Cybersecurity Studies. My experience spans software development, database systems, authentication, and networking, with a growing focus on cybersecurity and cloud technologies.
-
-Through university projects, I've worked on applications involving user authentication, role-based access control, database integration, and real-time functionality. I enjoy understanding how different parts of a system work together, identifying potential problems, and improving how applications handle them.
-
-Outside of university, I'm the **Founder and Creative Director of Vealth Media**, where I work with clients on websites, domains, and digital projects. Managing my own business has given me experience balancing technical work with client communication, project requirements, and practical decisions that go beyond writing code.
-
----
-
-## 02 / Selected Work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<h2><a href="https://github.com/PuriiTarun/DomainGuard">DomainGuard</a></h2>
-
-<strong>Website Security Diagnostic Tool</strong>
-
-<p>
-<img src="https://img.shields.io/badge/Python-171717?style=flat-square&logo=python&logoColor=white">
-<img src="https://img.shields.io/badge/Requests-171717?style=flat-square&logoColor=white">
-<img src="https://img.shields.io/badge/pytest-171717?style=flat-square&logo=pytest&logoColor=white">
+<p align="center">
+  <a href="https://github.com/PuriiTarun#contribution-activity">View contribution history</a>
 </p>
-
-<p>A Python command-line tool for checking website connectivity and common security configuration issues.</p>
-
-<ul>
-  <li>Implemented verified HTTPS connectivity checks and network error handling</li>
-  <li>Added domain validation and initial DNS/IP address screening</li>
-  <li>Created automated tests for successful results and failure cases</li>
-</ul>
-
-<p><strong>28 automated tests passing</strong></p>
-
-<p><a href="https://github.com/PuriiTarun/DomainGuard"><strong>View Repository ↗</strong></a></p>
-
-</td>
-<td width="50%" valign="top">
-
-<h2>DeferWiz</h2>
-
-<strong>Android Application</strong>
-
-<p>
-<img src="https://img.shields.io/badge/Kotlin-171717?style=flat-square&logo=kotlin&logoColor=white">
-<img src="https://img.shields.io/badge/Jetpack_Compose-171717?style=flat-square&logo=jetpackcompose&logoColor=white">
-<img src="https://img.shields.io/badge/Supabase-171717?style=flat-square&logo=supabase&logoColor=white">
-</p>
-
-<p>An Android application developed to help students and faculty manage academic deferral requests.</p>
-
-<ul>
-  <li>Developed authentication and role-based access features</li>
-  <li>Worked on database integration and real-time functionality</li>
-  <li>Built and tested student and faculty workflows</li>
-</ul>
-
-<p><strong>2nd place out of 32 teams</strong></p>
-
-<p>MacEwan University Software Engineering Competition</p>
-
-</td>
-</tr>
-</table>
-
----
-
-## 03 / Technical Stack
-
-### Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-171717?style=for-the-badge&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-171717?style=for-the-badge&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/Kotlin-171717?style=for-the-badge&logo=kotlin&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-171717?style=for-the-badge&logo=javascript&logoColor=white">
-  <img src="https://img.shields.io/badge/C-171717?style=for-the-badge&logo=c&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL-171717?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/HTML5-171717?style=for-the-badge&logo=html5&logoColor=white">
-  <img src="https://img.shields.io/badge/CSS3-171717?style=for-the-badge&logo=css&logoColor=white">
-</p>
-
-### Development & Databases
-
-<p>
-  <img src="https://img.shields.io/badge/Git-171717?style=for-the-badge&logo=git&logoColor=white">
-  <img src="https://img.shields.io/badge/GitHub-171717?style=for-the-badge&logo=github&logoColor=white">
-  <img src="https://img.shields.io/badge/PostgreSQL-171717?style=for-the-badge&logo=postgresql&logoColor=white">
-  <img src="https://img.shields.io/badge/SQL_Server-171717?style=for-the-badge&logoColor=white">
-  <img src="https://img.shields.io/badge/Supabase-171717?style=for-the-badge&logo=supabase&logoColor=white">
-  <img src="https://img.shields.io/badge/REST_APIs-171717?style=for-the-badge&logoColor=white">
-</p>
-
-### Systems, Cloud & Security
-
-<p>
-  <img src="https://img.shields.io/badge/Linux-171717?style=for-the-badge&logo=linux&logoColor=white">
-  <img src="https://img.shields.io/badge/Windows-171717?style=for-the-badge&logo=windows11&logoColor=white">
-  <img src="https://img.shields.io/badge/Microsoft_Azure-171717?style=for-the-badge&logo=microsoftazure&logoColor=white">
-  <img src="https://img.shields.io/badge/PowerShell-171717?style=for-the-badge&logo=powershell&logoColor=white">
-  <img src="https://img.shields.io/badge/Bash-171717?style=for-the-badge&logo=gnubash&logoColor=white">
-  <img src="https://img.shields.io/badge/Wireshark-171717?style=for-the-badge&logo=wireshark&logoColor=white">
-  <img src="https://img.shields.io/badge/Microsoft_Entra-171717?style=for-the-badge&logoColor=white">
-</p>
-
----
-
-## 04 / Current Focus
-
-I'm currently focused on developing my skills in **cybersecurity, cloud security, and software engineering**, particularly in areas involving network security, identity management, and secure application development.
-
-My main personal project is **DomainGuard**, a Python-based website diagnostic tool. I'm continuing to expand its security checks while improving network error handling, automated testing, and reporting. My goal is to develop it into a reliable command-line application that can be used for practical, authorized website assessments.
-
-Alongside development, I'm strengthening my knowledge of **Microsoft Azure, Microsoft Entra, authentication systems, and access management** through coursework and hands-on learning. I'm also working on writing more maintainable code, testing unusual failure scenarios, and understanding the security decisions behind the applications I build.
 
 ---
 
 <p align="center">
-  <strong>CONTACT</strong>
+  <strong>Let's connect.</strong><br>
+  I'm always open to collaborating on interesting software and security projects.<br>
+  <a href="https://www.linkedin.com/in/purit/">LinkedIn</a> · <a href="mailto:tarun1puri@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  <a href="mailto:tarun1puri@gmail.com">Email</a>
-  &nbsp;&nbsp;|&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/purit/">LinkedIn</a>
-</p>
-
-<p align="center">
-  <sub>Edmonton, Alberta, Canada</sub>
-</p>
+<!-- Design inspiration: CyrisXD/CyrisXD, Thaiane/Thaiane, anmol098/anmol098, ddroid/ddroid. Original banner and profile content. -->
