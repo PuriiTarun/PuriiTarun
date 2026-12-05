@@ -1,41 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="308" viewBox="0 0 960 308" role="img" aria-labelledby="title desc">
-  <title id="title">Tarun Puri — Software development and cybersecurity</title>
-  <desc id="desc">A dark developer banner with a blue and teal terminal illustration.</desc>
-  <defs>
-    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#0a101b"/></linearGradient>
-    <linearGradient id="accent" x2="1" y2="0"><stop stop-color="#65d5f4"/><stop offset="1" stop-color="#59e4b0"/></linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#93c5fd" stroke-opacity=".07"/></pattern>
-    <clipPath id="frame"><rect x="1" y="1" width="958" height="306" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="960" height="308" fill="url(#bg)"/>
-    <rect width="960" height="308" fill="url(#grid)"/>
-    <path d="M0 282H960" stroke="#253449"/>
-    <rect x="42" y="39" width="5" height="31" rx="2.5" fill="url(#accent)"/>
-    <text x="59" y="59" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13" letter-spacing="2" fill="#8ecde3">DEVELOPER / SECURITY</text>
-    <text x="42" y="126" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="57" fill="#f0f6fc">Tarun Puri</text>
-    <text x="44" y="165" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#b6c7db">Software development &amp; cybersecurity</text>
-    <text x="44" y="194" font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#a4b5c8">Computer Science · MacEwan University</text>
-    <path d="M44 216H466" stroke="#33465b"/>
-    <text x="44" y="242" font-family="ui-monospace, Consolas, monospace" font-size="13" fill="#78e2c0">KOTLIN  /  PYTHON  /  SECURITY</text>
-    <g transform="translate(523 44)">
-      <rect x="0" y="5" width="395" height="208" rx="12" fill="#050a12" opacity=".5"/>
-      <rect width="395" height="208" rx="12" fill="#111c2a" stroke="#3b536b"/>
-      <path d="M0 36H395" stroke="#33465b"/>
-      <circle cx="19" cy="18" r="4" fill="#ff8182"/><circle cx="34" cy="18" r="4" fill="#edc66d"/><circle cx="49" cy="18" r="4" fill="#65d9a6"/>
-      <text x="197" y="22" text-anchor="middle" font-family="ui-monospace, Consolas, monospace" font-size="12" fill="#a4b5c8">~/portfolio</text>
-      <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="13">
-        <text x="18" y="62" fill="#78e2c0">$ <tspan fill="#f0f6fc">whoami</tspan></text>
-        <text x="18" y="84" fill="#b7c9dc">computer_science_student</text>
-        <text x="18" y="113" fill="#78e2c0">$ <tspan fill="#f0f6fc">cat interests.txt</tspan></text>
-        <text x="18" y="135" fill="#b7c9dc">android / secure systems</text>
-        <text x="18" y="155" fill="#b7c9dc">automation / cloud / testing</text>
-        <text x="18" y="184" fill="#78e2c0">$</text>
-        <rect x="32" y="173" width="8" height="14" rx="1" fill="#78e2c0"><animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.6s" repeatCount="4"/></rect>
-      </g>
-    </g>
-    <text x="44" y="299" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.3" fill="#9db2c9">EDMONTON, AB  /  CANADA</text>
-    <text x="916" y="299" text-anchor="end" font-family="ui-monospace, Consolas, monospace" font-size="10" letter-spacing="1.3" fill="#9db2c9">BUILD · TEST · IMPROVE</text>
-  </g>
-  <rect x="1" y="1" width="958" height="306" rx="18" fill="none" stroke="#34485e"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="320" viewBox="0 0 960 320" role="img" aria-labelledby="title desc">
+<title id="title">Tarun Puri — Software Development and Cybersecurity</title>
+<desc id="desc">A dark blue and teal developer banner with a secure-network illustration.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1020"/><stop offset=".55" stop-color="#101a33"/><stop offset="1" stop-color="#0a0f1a"/></linearGradient>
+<linearGradient id="accent" x2="1" y2="0"><stop stop-color="#60a5fa"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+<linearGradient id="soft" x2="1" y2="1"><stop stop-color="#1e293b"/><stop offset="1" stop-color="#0f172a"/></linearGradient>
+<radialGradient id="glow"><stop stop-color="#38bdf8" stop-opacity=".19"/><stop offset="1" stop-color="#38bdf8" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#93c5fd" stroke-opacity=".06"/></pattern>
+<clipPath id="clip"><rect x="2" y="2" width="956" height="316" rx="24"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="960" height="320" fill="url(#bg)"/>
+<rect width="960" height="320" fill="url(#grid)"/>
+<circle cx="775" cy="110" r="220" fill="url(#glow)"/>
+<rect x="43" y="39" width="467" height="213" rx="20" fill="url(#soft)" stroke="#334155"/>
+<rect x="65" y="62" width="5" height="24" rx="2.5" fill="url(#accent)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="81" y="79" font-size="12" font-weight="700" letter-spacing="2.1" fill="#7dd3fc">SOFTWARE / SECURITY / SYSTEMS</text>
+<text x="65" y="130" font-size="49" font-weight="700" fill="#f8fafc">Tarun Puri</text>
+<text x="67" y="162" font-size="19" font-weight="600" fill="#cbd5e1">Software Development &amp; Cybersecurity</text>
+<text x="67" y="188" font-size="15" fill="#a9b8cc">Computer Science at MacEwan University</text>
+<g font-size="11" font-weight="700" text-anchor="middle">
+<rect x="67" y="207" width="83" height="26" rx="13" fill="#0f172a" stroke="#60a5fa"/><text x="108.5" y="224" fill="#bfdbfe">KOTLIN</text>
+<rect x="159" y="207" width="83" height="26" rx="13" fill="#0f172a" stroke="#2dd4bf"/><text x="200.5" y="224" fill="#99f6e4">PYTHON</text>
+<rect x="251" y="207" width="93" height="26" rx="13" fill="#0f172a" stroke="#64748b"/><text x="297.5" y="224" fill="#e2e8f0">SECURITY</text>
+</g>
+</g>
+<g transform="translate(535 39)">
+<rect width="382" height="213" rx="20" fill="#0b1220" fill-opacity=".55" stroke="#334155"/>
+<g fill="none" stroke="#38bdf8">
+<circle cx="191" cy="106" r="79" stroke-opacity=".17"/><circle cx="191" cy="106" r="59" stroke-opacity=".26" stroke-dasharray="3 6"/><circle cx="191" cy="106" r="40" stroke-opacity=".2"/>
+<path d="M52 59H100L131 86L191 106L257 67H330 M52 154H101L131 127L191 106L258 149H330" stroke="url(#accent)" stroke-width="1.5"/>
+<path d="M131 86V127 M257 67L258 149 M100 59V30H143 M101 154V181H143 M330 67V35H289 M330 149V181H289" stroke="#789ab5" stroke-opacity=".46"/>
+</g>
+<g fill="#60a5fa"><circle cx="52" cy="59" r="4"/><circle cx="131" cy="86" r="5"/><circle cx="258" cy="149" r="5"/><circle cx="330" cy="67" r="4"/></g>
+<g fill="#2dd4bf"><circle cx="52" cy="154" r="4"/><circle cx="131" cy="127" r="5"/><circle cx="257" cy="67" r="5"/><circle cx="330" cy="149" r="4"/></g>
+<path d="M191 67C177 76 158 79 158 79V113C158 135 176 147 191 154C206 147 224 135 224 113V79C224 79 205 76 191 67Z" fill="#0f172a" stroke="url(#accent)" stroke-width="2.5"/>
+<path d="M178 108L187 117L205 97" fill="none" stroke="#5eead4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="monospace" font-size="10" letter-spacing="1" fill="#a9b8cc"><text x="18" y="22">01 / NETWORK</text><text x="364" y="199" text-anchor="end">02 / TRUST</text></g>
+<g fill="#5eead4"><circle cx="143" cy="30" r="2.5"/><circle cx="143" cy="181" r="2.5"/><circle cx="289" cy="35" r="2.5"/><circle cx="289" cy="181" r="2.5"/></g>
+</g>
+<path d="M43 273H917" stroke="#334155"/>
+<g font-family="Arial, Helvetica, sans-serif" font-size="11" font-weight="600" letter-spacing="1.5" fill="#a9b8cc"><text x="43" y="292">EDMONTON, ALBERTA</text><text x="917" y="292" text-anchor="end">BUILD / SECURE / IMPROVE</text></g>
+</g>
+<rect x="2" y="2" width="956" height="316" rx="24" fill="none" stroke="#475569"/>
 </svg>
