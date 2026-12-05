@@ -14,7 +14,7 @@
   <a href="https://github.com/PuriiTarun?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPuriiTarun&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;logo=github&amp;logoColor=8cc9ef&amp;labelColor=101827&amp;color=237b83&amp;cacheSeconds=300" alt="Public repositories"></a>
 </p>
 
-## Hi there
+## Hi there 👋
 
 I'm a Computer Science student at **MacEwan University** in Edmonton, Alberta, specializing in System and Information Security with a minor in Cybersecurity Studies.
 
@@ -49,27 +49,23 @@ I'm open to internships and junior opportunities in software development, cybers
 
 <a href="https://github.com/PuriiTarun/DomainGuard"><img align="right" width="195" src="./assets/projects/domainguard.svg" alt="DomainGuard test results and Python coverage; see verification workflow"></a>
 
-A Python-powered tool that makes domain, website and email configuration easier to understand. It provides DNS and security observations through a CLI and web interface, turning technical findings into actionable reports.
+A Python-powered diagnostic tool for DNS, website and email security configurations, with a CLI, web interface and actionable reports.
 
 **Built with:** Python, JavaScript, HTML/CSS, pytest, DNS and TLS.
 
-[**Source code**](https://github.com/PuriiTarun/DomainGuard) · [**Try it online ↗**](https://domainguard-check.vercel.app/)
+[**Source code**](https://github.com/PuriiTarun/DomainGuard) · [**Live demo**](https://domainguard-check.vercel.app/) (DNS and email checks)
 
-<sub>Verification card is refreshed by GitHub Actions; the initial baseline is November 27, 2026. Full assessment engine runs locally; hosted mode supports DNS and email checks.</sub>
-
-<br clear="right">
+<sub>Verification: [GitHub Actions](https://github.com/PuriiTarun/PuriiTarun/actions/workflows/domainguard-card.yml). Initial baseline: November 27, 2026.</sub>
 
 ### DeferWiz · Android exam deferral platform
 
 <img align="right" width="195" src="./assets/projects/deferwiz.svg" alt="Second place out of 32 teams at the MacEwan software engineering competition">
 
-A native Android application built as a university team project to simplify exam deferral requests. I contributed to student and faculty workflows, two-factor authentication, role-based access and real-time updates.
+A native Android team project that simplifies academic exam deferrals, with role-based workflows, two-factor authentication and real-time updates.
 
 **Built with:** Kotlin, Jetpack Compose, Supabase and PostgreSQL.
 
-**Recognition:** 2nd place out of 32 teams at MacEwan's software engineering competition.
-
-<br clear="right">
+**Recognition:** 2nd of 32 teams at MacEwan's software engineering competition.
 
 ## My toolbox
 
@@ -81,22 +77,14 @@ A native Android application built as a university team project to simplify exam
 
 [![Android Studio, .NET, PostgreSQL, Supabase, Git, GitHub, Visual Studio and Linux](https://skillicons.dev/icons?i=androidstudio,dotnet,postgres,supabase,git,github,visualstudio,linux&perline=8)](https://skillicons.dev)
 
-| Area | Technologies and concepts |
-| :--- | :--- |
-| Mobile development | Kotlin, Jetpack Compose, Android navigation and state management |
-| Backend & data | Python, REST APIs, SQL, PostgreSQL, SQL Server, Supabase |
-| Security & networking | TOTP, role-based access, DNS, TLS, SPF, DMARC |
-| Testing & automation | pytest, JavaScript tests, Bash, PowerShell, Git |
-| Systems & cloud learning | Windows, Linux, macOS, Oracle Cloud Infrastructure, Microsoft Entra |
+**Also working with:** SQL, SQL Server, pytest, Bash and PowerShell.
 
 ## Certifications & learning
 
-| Credential | Issuer |
-| :--- | :--- |
-| Oracle Cloud Infrastructure Architect Associate | Oracle |
-| Applied Skills — Microsoft Entra identities and access | Microsoft |
-| Junior Cybersecurity Analyst Career Path | Cisco Networking Academy |
-| NSE 1 | Fortinet |
+- **Oracle:** Cloud Infrastructure Architect Associate
+- **Microsoft:** Applied Skills — Microsoft Entra identities and access
+- **Cisco Networking Academy:** Junior Cybersecurity Analyst Career Path
+- **Fortinet:** NSE 1
 
 ## GitHub activity
 
