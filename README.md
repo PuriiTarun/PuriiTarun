@@ -24,26 +24,520 @@ Outside of university, I'm the founder of **Vealth Media**, where I lead digital
 
 ### A little more about me
 
+My developer profile, in a few different languages. Expand any version to explore.
+
+<details open>
+<summary><b>JSON · profile.json</b></summary>
+
+```json
+{
+  "name": "Tarun Puri",
+  "location": "Edmonton, Alberta, Canada",
+  "education": {
+    "university": "MacEwan University",
+    "degree": "BSc Computer Science",
+    "specialization": "System and Information Security",
+    "minor": "Cybersecurity Studies"
+  },
+  "languages": ["Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS"],
+  "technologies": {
+    "mobile": ["Android", "Jetpack Compose"],
+    "backend": ["REST APIs", "Supabase", "PostgreSQL", "SQL Server"],
+    "security": ["TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC"],
+    "testing": ["pytest", "JavaScript tests"],
+    "tools": ["Git", "GitHub", "Bash", "PowerShell"],
+    "systems": ["Windows", "Linux", "macOS"]
+  },
+  "projects": {
+    "DomainGuard": "Domain security diagnostics",
+    "DeferWiz": "Android exam deferral platform"
+  },
+  "experience": {
+    "VealthMedia": "Founder & Creative Director",
+    "freelance": "Python bots and automation"
+  },
+  "credentials": ["Oracle Cloud Infrastructure Architect Associate", "Microsoft Applied Skills: Entra identities and access", "Cisco Junior Cybersecurity Analyst Career Path", "Fortinet NSE 1"],
+  "currentlyBuilding": "DomainGuard",
+  "interests": ["Secure software", "Android", "Networking", "Automation"],
+  "learning": ["Cloud infrastructure", "Identity and access management"],
+  "openTo": ["Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support"],
+  "workLocation": ["Edmonton", "Remote within Canada"]
+}
+```
+
+</details>
+
+<details>
+<summary><b>Kotlin · Developer.kt</b></summary>
+
 ```kotlin
 object Tarun {
-    val education = "Computer Science @ MacEwan University"
+    val name = "Tarun Puri"
     val location = "Edmonton, Alberta, Canada"
 
-    val languages = listOf("Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL")
+    object Education {
+        val university = "MacEwan University"
+        val degree = "BSc Computer Science"
+        val specialization = "System and Information Security"
+        val minor = "Cybersecurity Studies"
+    }
+
+    val languages = listOf("Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS")
 
     object Stack {
         val mobile   = listOf("Android", "Jetpack Compose")
-        val backend  = listOf("REST APIs", "Supabase", "PostgreSQL")
-        val security = listOf("Authentication", "DNS", "TLS", "RBAC")
-        val testing  = listOf("pytest", "Automated testing")
+        val backend  = listOf("REST APIs", "Supabase", "PostgreSQL", "SQL Server")
+        val security = listOf("TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC")
+        val testing  = listOf("pytest", "JavaScript tests")
+        val tools    = listOf("Git", "GitHub", "Bash", "PowerShell")
+        val systems  = listOf("Windows", "Linux", "macOS")
     }
 
-    val interests = listOf("Secure systems", "Cloud infrastructure", "Automation")
-    val currentProject = "DomainGuard"
+    val projects = mapOf(
+        "DomainGuard" to "Domain security diagnostics",
+        "DeferWiz" to "Android exam deferral platform"
+    )
 
-    fun connect() = "Always open to collaborating and learning something new."
+    val experience = mapOf(
+        "Vealth Media" to "Founder & Creative Director",
+        "Freelance" to "Python bots and automation"
+    )
+
+    val credentials = listOf(
+        "Oracle Cloud Infrastructure Architect Associate",
+        "Microsoft Applied Skills: Entra identities and access",
+        "Cisco Junior Cybersecurity Analyst Career Path",
+        "Fortinet NSE 1"
+    )
+
+    val currentlyBuilding = "DomainGuard"
+    val interests = listOf("Secure software", "Android", "Networking", "Automation")
+    val learning = listOf("Cloud infrastructure", "Identity and access management")
+    val openTo = listOf("Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support")
+    val workLocation = listOf("Edmonton", "Remote within Canada")
+
+    fun connect() = "Let's build something useful."
 }
 ```
+
+</details>
+
+<details>
+<summary><b>Python · developer.py</b></summary>
+
+```python
+from dataclasses import dataclass, field
+
+@dataclass
+class Developer:
+    name: str = "Tarun Puri"
+    location: str = "Edmonton, Alberta, Canada"
+    education: dict = field(default_factory=lambda: {
+        "university": "MacEwan University",
+        "degree": "BSc Computer Science",
+        "specialization": "System and Information Security",
+        "minor": "Cybersecurity Studies"
+    })
+    languages: list[str] = field(default_factory=lambda: [
+        "Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS"
+    ])
+    technologies: dict = field(default_factory=lambda: {
+        "mobile": ["Android", "Jetpack Compose"],
+        "backend": ["REST APIs", "Supabase", "PostgreSQL", "SQL Server"],
+        "security": ["TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC"],
+        "testing": ["pytest", "JavaScript tests"],
+        "tools": ["Git", "GitHub", "Bash", "PowerShell"],
+        "systems": ["Windows", "Linux", "macOS"]
+    })
+    projects: dict = field(default_factory=lambda: {
+        "DomainGuard": "Domain security diagnostics",
+        "DeferWiz": "Android exam deferral platform"
+    })
+    experience: dict = field(default_factory=lambda: {
+        "VealthMedia": "Founder & Creative Director",
+        "freelance": "Python bots and automation"
+    })
+    credentials: list[str] = field(default_factory=lambda: [
+        "Oracle Cloud Infrastructure Architect Associate",
+        "Microsoft Applied Skills: Entra identities and access",
+        "Cisco Junior Cybersecurity Analyst Career Path",
+        "Fortinet NSE 1"
+    ])
+    currently_building: str = "DomainGuard"
+    interests: list[str] = field(default_factory=lambda: [
+        "Secure software", "Android", "Networking", "Automation"
+    ])
+    learning: list[str] = field(default_factory=lambda: [
+        "Cloud infrastructure", "Identity and access management"
+    ])
+    open_to: list[str] = field(default_factory=lambda: [
+        "Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support"
+    ])
+    work_location: list[str] = field(default_factory=lambda: [
+        "Edmonton", "Remote within Canada"
+    ])
+
+tarun = Developer()
+```
+
+</details>
+
+<details>
+<summary><b>Java · Developer.java</b></summary>
+
+```java
+import java.util.List;
+import java.util.Map;
+
+class Developer {
+    String name = "Tarun Puri";
+    String location = "Edmonton, Alberta, Canada";
+
+    Map<String, String> education = Map.of(
+        "university", "MacEwan University",
+        "degree", "BSc Computer Science",
+        "specialization", "System and Information Security",
+        "minor", "Cybersecurity Studies"
+    );
+
+    List<String> languages = List.of(
+        "Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS"
+    );
+
+    Map<String, List<String>> technologies = Map.of(
+        "mobile", List.of("Android", "Jetpack Compose"),
+        "backend", List.of("REST APIs", "Supabase", "PostgreSQL", "SQL Server"),
+        "security", List.of("TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC"),
+        "testing", List.of("pytest", "JavaScript tests"),
+        "tools", List.of("Git", "GitHub", "Bash", "PowerShell"),
+        "systems", List.of("Windows", "Linux", "macOS")
+    );
+
+    Map<String, String> projects = Map.of(
+        "DomainGuard", "Domain security diagnostics",
+        "DeferWiz", "Android exam deferral platform"
+    );
+
+    Map<String, String> experience = Map.of(
+        "VealthMedia", "Founder & Creative Director",
+        "freelance", "Python bots and automation"
+    );
+
+    List<String> credentials = List.of(
+        "Oracle Cloud Infrastructure Architect Associate",
+        "Microsoft Applied Skills: Entra identities and access",
+        "Cisco Junior Cybersecurity Analyst Career Path",
+        "Fortinet NSE 1"
+    );
+
+    String currentlyBuilding = "DomainGuard";
+    List<String> interests = List.of("Secure software", "Android", "Networking", "Automation");
+    List<String> learning = List.of("Cloud infrastructure", "Identity and access management");
+    List<String> openTo = List.of("Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support");
+    List<String> workLocation = List.of("Edmonton", "Remote within Canada");
+
+    String connect() {
+        return "Let's build something useful.";
+    }
+}
+```
+
+</details>
+
+<details>
+<summary><b>C# · Developer.cs</b></summary>
+
+```csharp
+var tarun = new
+{
+    Name = "Tarun Puri",
+    Location = "Edmonton, Alberta, Canada",
+    Education = new
+    {
+        University = "MacEwan University",
+        Degree = "BSc Computer Science",
+        Specialization = "System and Information Security",
+        Minor = "Cybersecurity Studies"
+    },
+    Languages = new[] { "Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS" },
+    Technologies = new
+    {
+        Mobile = new[] { "Android", "Jetpack Compose" },
+        Backend = new[] { "REST APIs", "Supabase", "PostgreSQL", "SQL Server" },
+        Security = new[] { "TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC" },
+        Testing = new[] { "pytest", "JavaScript tests" },
+        Tools = new[] { "Git", "GitHub", "Bash", "PowerShell" },
+        Systems = new[] { "Windows", "Linux", "macOS" }
+    },
+    Projects = new
+    {
+        DomainGuard = "Domain security diagnostics",
+        DeferWiz = "Android exam deferral platform"
+    },
+    Experience = new
+    {
+        VealthMedia = "Founder & Creative Director",
+        Freelance = "Python bots and automation"
+    },
+    Credentials = new[]
+    {
+        "Oracle Cloud Infrastructure Architect Associate",
+        "Microsoft Applied Skills: Entra identities and access",
+        "Cisco Junior Cybersecurity Analyst Career Path",
+        "Fortinet NSE 1"
+    },
+    CurrentlyBuilding = "DomainGuard",
+    Interests = new[] { "Secure software", "Android", "Networking", "Automation" },
+    Learning = new[] { "Cloud infrastructure", "Identity and access management" },
+    OpenTo = new[] { "Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support" },
+    WorkLocation = new[] { "Edmonton", "Remote within Canada" }
+};
+```
+
+</details>
+
+<details>
+<summary><b>C · developer.c</b></summary>
+
+```c
+typedef struct {
+    const char *name;
+    const char *location;
+    const char *university;
+    const char *degree;
+    const char *specialization;
+    const char *minor;
+    const char *languages[9];
+    const char *mobile[2];
+    const char *backend[4];
+    const char *security[6];
+    const char *testing[2];
+    const char *tools[4];
+    const char *systems[3];
+    const char *projects[2];
+    const char *experience[2];
+    const char *credentials[4];
+    const char *currently_building;
+    const char *interests[4];
+    const char *learning[2];
+    const char *open_to[5];
+    const char *work_location[2];
+} Developer;
+
+const Developer tarun = {
+    .name = "Tarun Puri",
+    .location = "Edmonton, Alberta, Canada",
+    .university = "MacEwan University",
+    .degree = "BSc Computer Science",
+    .specialization = "System and Information Security",
+    .minor = "Cybersecurity Studies",
+    .languages = { "Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS" },
+    .mobile = { "Android", "Jetpack Compose" },
+    .backend = { "REST APIs", "Supabase", "PostgreSQL", "SQL Server" },
+    .security = { "TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC" },
+    .testing = { "pytest", "JavaScript tests" },
+    .tools = { "Git", "GitHub", "Bash", "PowerShell" },
+    .systems = { "Windows", "Linux", "macOS" },
+    .projects = {
+        "DomainGuard — Domain security diagnostics",
+        "DeferWiz — Android exam deferral platform"
+    },
+    .experience = {
+        "Vealth Media — Founder & Creative Director",
+        "Freelance — Python bots and automation"
+    },
+    .credentials = {
+        "Oracle Cloud Infrastructure Architect Associate",
+        "Microsoft Applied Skills: Entra identities and access",
+        "Cisco Junior Cybersecurity Analyst Career Path",
+        "Fortinet NSE 1"
+    },
+    .currently_building = "DomainGuard",
+    .interests = { "Secure software", "Android", "Networking", "Automation" },
+    .learning = { "Cloud infrastructure", "Identity and access management" },
+    .open_to = { "Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support" },
+    .work_location = { "Edmonton", "Remote within Canada" }
+};
+```
+
+</details>
+
+<details>
+<summary><b>JavaScript · developer.js</b></summary>
+
+```javascript
+const tarun = {
+  name: "Tarun Puri",
+  location: "Edmonton, Alberta, Canada",
+  education: {
+    university: "MacEwan University",
+    degree: "BSc Computer Science",
+    specialization: "System and Information Security",
+    minor: "Cybersecurity Studies"
+  },
+  languages: ["Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS"],
+  technologies: {
+    mobile: ["Android", "Jetpack Compose"],
+    backend: ["REST APIs", "Supabase", "PostgreSQL", "SQL Server"],
+    security: ["TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC"],
+    testing: ["pytest", "JavaScript tests"],
+    tools: ["Git", "GitHub", "Bash", "PowerShell"],
+    systems: ["Windows", "Linux", "macOS"]
+  },
+  projects: {
+    DomainGuard: "Domain security diagnostics",
+    DeferWiz: "Android exam deferral platform"
+  },
+  experience: {
+    VealthMedia: "Founder & Creative Director",
+    freelance: "Python bots and automation"
+  },
+  credentials: ["Oracle Cloud Infrastructure Architect Associate", "Microsoft Applied Skills: Entra identities and access", "Cisco Junior Cybersecurity Analyst Career Path", "Fortinet NSE 1"],
+  currentlyBuilding: "DomainGuard",
+  interests: ["Secure software", "Android", "Networking", "Automation"],
+  learning: ["Cloud infrastructure", "Identity and access management"],
+  openTo: ["Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support"],
+  workLocation: ["Edmonton", "Remote within Canada"]
+};
+
+const connect = () => "Let's build something useful.";
+```
+
+</details>
+
+<details>
+<summary><b>SQL · developer.sql</b></summary>
+
+```sql
+-- Developer profile as a single SQL result row
+SELECT
+    'Tarun Puri' AS name,
+    'Edmonton, Alberta, Canada' AS location,
+    'MacEwan University' AS university,
+    'BSc Computer Science' AS degree,
+    'System and Information Security' AS specialization,
+    'Cybersecurity Studies' AS minor,
+    'Kotlin, Python, Java, C#, C, JavaScript, SQL, HTML, CSS' AS languages,
+    'Android, Jetpack Compose' AS mobile,
+    'REST APIs, Supabase, PostgreSQL, SQL Server' AS backend,
+    'TOTP, RBAC, DNS, HTTPS/TLS, SPF, DMARC' AS security,
+    'pytest, JavaScript tests' AS testing,
+    'Git, GitHub, Bash, PowerShell' AS tools,
+    'Windows, Linux, macOS' AS systems,
+    'DomainGuard — Domain security diagnostics; DeferWiz — Android exam deferral platform' AS projects,
+    'Vealth Media — Founder & Creative Director; Freelance — Python bots and automation' AS experience,
+    'Oracle Cloud Infrastructure Architect Associate; Microsoft Applied Skills: Entra identities and access; Cisco Junior Cybersecurity Analyst Career Path; Fortinet NSE 1' AS credentials,
+    'DomainGuard' AS currently_building,
+    'Secure software, Android, Networking, Automation' AS interests,
+    'Cloud infrastructure, Identity and access management' AS learning,
+    'Internships, Junior software roles, Cybersecurity, QA, Technical support' AS open_to,
+    'Edmonton, Remote within Canada' AS work_location;
+```
+
+</details>
+
+<details>
+<summary><b>HTML &amp; CSS · developer.html / style.css</b></summary>
+
+```html
+<article class="developer-profile">
+  <h1>Tarun Puri</h1>
+  <p>Edmonton, Alberta, Canada</p>
+
+  <section>
+    <h2>Education</h2>
+    <p>BSc Computer Science · MacEwan University</p>
+    <p>System and Information Security · Cybersecurity Studies minor</p>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <p>Kotlin · Python · Java · C# · C · JavaScript · SQL · HTML · CSS</p>
+    <h2>Technical stack</h2>
+    <dl>
+      <dt>Mobile</dt>
+      <dd>Android, Jetpack Compose</dd>
+      <dt>Backend</dt>
+      <dd>REST APIs, Supabase, PostgreSQL, SQL Server</dd>
+      <dt>Security</dt>
+      <dd>TOTP, RBAC, DNS, HTTPS/TLS, SPF, DMARC</dd>
+      <dt>Testing</dt>
+      <dd>pytest, JavaScript tests</dd>
+      <dt>Tools</dt>
+      <dd>Git, GitHub, Bash, PowerShell</dd>
+      <dt>Systems</dt>
+      <dd>Windows, Linux, macOS</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+    <a href="https://github.com/PuriiTarun/DomainGuard">DomainGuard</a>
+    <p>Domain security diagnostics</p>
+    <h3>DeferWiz</h3>
+    <p>Android exam deferral platform</p>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+    <p>Vealth Media · Founder &amp; Creative Director</p>
+    <p>Freelance · Python bots and automation</p>
+    <h2>Credentials</h2>
+    <ul>
+      <li>Oracle Cloud Infrastructure Architect Associate</li>
+      <li>Microsoft Applied Skills: Entra identities and access</li>
+      <li>Cisco Junior Cybersecurity Analyst Career Path</li>
+      <li>Fortinet NSE 1</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Currently building</h2>
+    <p>DomainGuard</p>
+    <p>Interests: Secure software, Android, Networking, Automation</p>
+    <p>Learning: Cloud infrastructure, Identity and access management</p>
+    <p>Open to: Internships, Junior software roles, Cybersecurity, QA, Technical support</p>
+    <p>Work location: Edmonton or remote within Canada</p>
+  </section>
+</article>
+```
+
+```css
+/* A theme for the developer profile above. */
+.developer-profile {
+    --background: #0b1020;
+    --surface: #101827;
+    --text: #f4f8ff;
+    --accent: #65d5f4;
+    --highlight: #59e4b0;
+    max-width: 960px;
+    margin-inline: auto;
+    padding: 2rem;
+    color: var(--text);
+    background: var(--background);
+    border: 1px solid #34485e;
+    border-radius: 1rem;
+    font-family: system-ui, sans-serif;
+}
+
+.developer-profile section {
+    margin-block: 1.5rem;
+    padding: 1rem;
+    background: var(--surface);
+    border-radius: .75rem;
+}
+
+.developer-profile h2,
+.developer-profile dt {
+    color: var(--accent);
+}
+
+.developer-profile a {
+    color: var(--highlight);
+}
+```
+
+</details>
 
 I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
 
