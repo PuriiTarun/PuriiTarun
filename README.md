@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/header.svg" alt="Tarun Puri — Software development and cybersecurity" width="100%">
+  <img src="./assets/header.svg" alt="Tarun Puri | Software development and cybersecurity" width="100%">
 </p>
 
 <p align="center">
@@ -82,8 +82,8 @@ A native Android team project that simplifies academic exam deferrals, with role
 ## Certifications & learning
 
 - **Oracle:** Cloud Infrastructure Architect Associate
-- **Microsoft:** Applied Skills — Microsoft Entra identities and access
-- **Cisco Networking Academy:** Junior Cybersecurity Analyst Career Path
+- **Microsoft:** Applied Skills in Microsoft Entra identities and access
+- **Cisco:** Junior Cybersecurity Analyst Career Path
 - **Fortinet:** NSE 1
 
 ## GitHub activity
@@ -95,20 +95,15 @@ A native Android team project that simplifies academic exam deferrals, with role
 </p>
 
 <p align="center">
-  <a href="https://github.com/PuriiTarun">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=PuriiTarun&amp;bg_color=101827&amp;color=b6c7db&amp;line=65d5f4&amp;point=59e4b0&amp;area=true&amp;hide_border=true" alt="Recent GitHub contribution activity" width="100%">
-  </a>
+  <a href="https://github.com/PuriiTarun#contribution-activity">View contribution history</a>
 </p>
-
-<sub>Contribution graphics reflect data available to their providers, not proficiency or total time spent coding.</sub>
 
 ---
 
 <p align="center">
-  Interested in building useful software, solving technical problems or collaborating on a project?<br>
-  <a href="https://www.linkedin.com/in/purit/">LinkedIn</a> ·
-  <a href="mailto:tarun1puri@gmail.com">Email</a> ·
-  <a href="https://github.com/PuriiTarun?tab=repositories">Repositories</a>
+  <strong>Let's connect.</strong><br>
+  I'm always open to collaborating on interesting software and security projects.<br>
+  <a href="https://www.linkedin.com/in/purit/">LinkedIn</a> · <a href="mailto:tarun1puri@gmail.com">Email</a>
 </p>
 
 <!-- Design inspiration: CyrisXD/CyrisXD, Thaiane/Thaiane, anmol098/anmol098, ddroid/ddroid. Original banner and profile content. -->
