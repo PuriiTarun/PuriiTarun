@@ -78,12 +78,16 @@ def land_points(filename):
             polygons.append((min(lons), max(lons), min(lats), max(lats), polygon))
     points = []
     for row, lat in enumerate(range(-87, 90, 3)):
-        count = max(1, round(120 * math.cos(math.radians(lat))))
-        for column in range(count):
-            lon = -180 + (column + (0.75 if row % 2 else 0.25)) * 360 / count
-            if any(w <= lon <= e and s <= lat <= n and inside_ring(lon, lat, rings[0])
+        # Keep a fixed meridian lattice and thin high latitudes to counter
+        # convergence. Offset successive rings' selection with an irrational phase.
+        density = math.cos(math.radians(lat))
+        for column in range(120):
+            if (column * density + row * 0.618034) % 1 >= density:
+                continue
+            lon = -180 + (column + 0.25) * 3
+            if any(w <= lon <= e and south <= lat <= north and inside_ring(lon, lat, rings[0])
                    and not any(inside_ring(lon, lat, hole) for hole in rings[1:])
-                   for w, e, s, n, rings in polygons):
+                   for w, e, south, north, rings in polygons):
                 points.append((lat, lon))
     return points
 
@@ -132,33 +136,45 @@ def animation(attribute, values, transform=None):
     return f'<{tag} {attributes} values="{loop}" dur="{PERIOD}s" repeatCount="indefinite"/>'
 
 
-def land_pose(point):
-    depth = point[2]
-    alpha = opacity((depth - 0.035) / 0.24) * (0.60 + 0.40 * max(0, depth))
-    return xy(point), round(0.70 + 0.44 * max(0, depth), 2), round(alpha, 2)
+def meridian_pose(longitude, spin):
+    offset = math.radians(longitude + 95) - spin
+    tilt = math.radians(15)
+    scale = math.sin(offset)
+    slope = math.sin(tilt) * math.cos(offset)
+    clip_angle = math.degrees(math.atan2(-math.sin(tilt), math.cos(tilt) * math.cos(offset)))
+    return round(scale, 5), round(math.degrees(math.atan(slope)), 4), round(clip_angle, 4)
 
 
 def land_markup(land):
-    projectors = sample_projections(ROTATION_STEPS)
-    styles = []
-    for latitude in sorted({latitude for latitude, _ in land}):
-        name = f"land{latitude + 90}"
-        poses = [land_pose(project(geographic(latitude, 0))) for project in projectors]
-        rules = []
-        for index, ((x, y), scale, alpha) in enumerate([*poses, poses[0]]):
-            percent = round(100 * index / ROTATION_STEPS, 4)
-            rules.append(f'{percent:g}%{{transform:translate({x:g}px,{y:g}px) scale({scale:g});opacity:{alpha:g}}}')
-        styles.append(f'@keyframes {name}{{{"".join(rules)}}}')
-
-    dots = []
-    fallback = projectors[0]
+    # In meridian-local coordinates, u=R*cos(latitude) and v=-R*sin(latitude).
+    # Longitude rotation projects the entire meridian with scaleX and skewY.
+    # A local half-plane clips negative depth before the projection is applied.
+    nodes = {}
     for latitude, longitude in land:
-        (x, y), scale, alpha = land_pose(fallback(geographic(latitude, longitude)))
-        delay = -(PERIOD * (-longitude % 360) / 360)
-        dots.append(f'<circle class="network-land" r="1" opacity="{alpha:g}" '
-                    f'transform="translate({x:g} {y:g}) scale({scale:g})" '
-                    f'style="animation-name:land{latitude + 90};animation-delay:{delay:.5f}s"/>')
-    return "\n".join(styles), "\n".join(dots)
+        lat = math.radians(latitude)
+        u, v = RADIUS * math.cos(lat), -RADIUS * math.sin(lat)
+        nodes.setdefault(longitude, []).append(f"M{u:.2f},{v:.2f}h.03")
+
+    moving, still = [], []
+    count = 96
+    for index, (longitude, markers) in enumerate(sorted(nodes.items())):
+        scales, skews, clips = zip(*(meridian_pose(longitude, math.tau * step / count)
+                                     for step in range(count)))
+        path = (f'<path vector-effect="non-scaling-stroke" d="{"".join(markers)}"/>')
+        for animate, output, prefix in ((True, moving, "meridian"), (False, still, "still-meridian")):
+            clip_id = f"{prefix}-{index}"
+            clip_animation = animation("transform", clips, "rotate") if animate else ""
+            scale_animation = animation("transform", [f"{value:g} 1" for value in scales], "scale") if animate else ""
+            skew_animation = animation("transform", skews, "skewY") if animate else ""
+            output.append(
+                f'<clipPath id="{clip_id}"><rect x="1.4" y="-130" width="129" height="260" '
+                f'transform="rotate({clips[0]:g})">{clip_animation}</rect></clipPath>'
+                f'<g transform="scale({scales[0]:g} 1)">{scale_animation}'
+                f'<g transform="skewY({skews[0]:g})">{skew_animation}'
+                f'<g transform="scale(1 .96592583)"><g clip-path="url(#{clip_id})">'
+                f'{path}</g></g></g></g>'
+            )
+    return "\n".join(moving), "\n".join(still)
 
 
 def path_data(points):
@@ -266,7 +282,7 @@ def no_motion(markup):
 
 
 def globe_markup(land, hubs, routes):
-    styles, points = land_markup(land)
+    points, static_points = land_markup(land)
     rear = route_markup(routes, False)
     front = route_markup(routes, True)
     traffic = traffic_markup(hubs, routes)
@@ -281,14 +297,11 @@ def globe_markup(land, hubs, routes):
     return f'''{START}
 {CHROME_ORIGIN}
 <style>
-.network-land {{ animation-duration:{PERIOD}s;animation-timing-function:linear;animation-iteration-count:infinite }}
 .network-globe-still {{ display:none }}
 @media (prefers-reduced-motion: reduce) {{
-  .network-land {{ animation:none !important }}
   .network-globe-motion {{ display:none }}
   .network-globe-still {{ display:inline }}
 }}
-{styles}
 </style>
 <defs>
   <mask id="network-rear" maskUnits="userSpaceOnUse" x="-135" y="-135" width="270" height="270">
@@ -299,13 +312,20 @@ def globe_markup(land, hubs, routes):
 <circle r="143" fill="none" stroke="#6dc8e0" stroke-opacity=".10" stroke-dasharray="2 8"/>
 <circle r="131" fill="none" stroke="#6dc8e0" stroke-opacity=".16"/>
 <circle r="119" fill="url(#sphere)"/>
-<g clip-path="url(#earthClip)" fill="#62bcd7">
+<g class="network-globe-motion">
+<g clip-path="url(#earthClip)" fill="none" stroke="#62bcd7" stroke-opacity=".69" stroke-width="1.52" stroke-linecap="round">
+<g transform="rotate(12)">
 {points}
 </g>
-<g class="network-globe-motion">
+</g>
 {layers}
 </g>
 <g class="network-globe-still">
+<g clip-path="url(#earthClip)" fill="none" stroke="#62bcd7" stroke-opacity=".69" stroke-width="1.52" stroke-linecap="round">
+<g transform="rotate(12)">
+{static_points}
+</g>
+</g>
 {no_motion(layers)}
 </g>
 <circle r="119" fill="none" stroke="#8cefe1" stroke-opacity=".48" stroke-width="1.10"/>

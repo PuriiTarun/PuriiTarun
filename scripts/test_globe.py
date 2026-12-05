@@ -4,7 +4,7 @@ from pathlib import Path
 
 from generate_globe import (
     CITIES, LINKS, PACKET_STEPS, PERIOD, Route, camera, geographic, land_points,
-    packet_opacity, packet_poses, packet_state, route_path, sample_projections, xy,
+    meridian_pose, packet_opacity, packet_poses, packet_state, route_path, sample_projections, xy,
 )
 
 
@@ -24,6 +24,25 @@ class GlobeTests(unittest.TestCase):
                 self.assertLess(math.dist(actual, phased), 1e-12)
                 self.assertAlmostEqual(math.hypot(*actual), 1)
                 self.assertLess(math.dist(actual, camera(angle + math.tau)(geographic(lat, lon))), 1e-12)
+
+    def test_meridian_transforms_and_clip_match_orthographic_projection(self):
+        roll = math.radians(12)
+        for latitude in range(-87, 90, 9):
+            lat = math.radians(latitude)
+            u, v = math.cos(lat), -math.sin(lat)
+            for longitude in range(-178, 180, 13):
+                for angle in (0, 1, 3, 6.2):
+                    scale, skew, clip = meridian_pose(longitude, angle)
+                    east = scale * u
+                    down = math.cos(math.radians(15)) * v + math.tan(math.radians(skew)) * u
+                    rotated = (math.cos(roll) * east - math.sin(roll) * down,
+                               math.sin(roll) * east + math.cos(roll) * down)
+                    x, y, depth = camera(angle)(geographic(latitude, longitude))
+                    self.assertLess(math.dist(rotated, (x, -y)), 0.00001)
+                    normal = math.radians(clip)
+                    clip_distance = u * math.cos(normal) + v * math.sin(normal)
+                    if abs(depth) > 0.00001:
+                        self.assertEqual(clip_distance > 0, depth > 0)
 
     def test_routes_share_hub_positions_and_follow_the_great_circle(self):
         self.assertEqual(set(self.hubs), {name for link in LINKS for name in link})
