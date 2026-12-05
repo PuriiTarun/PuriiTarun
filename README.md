@@ -22,13 +22,27 @@ I like building tools that make complicated technical problems easier to underst
 
 Outside of university, I'm the founder of **Vealth Media**, where I lead digital projects and work directly with clients, from understanding their requirements to delivering the finished work.
 
+### A little more about me
+
 ```kotlin
-val tarun = mapOf(
-    "building" to "DomainGuard",
-    "interests" to listOf("Android", "Security", "Automation"),
-    "learning" to listOf("Cloud infrastructure", "Identity and access"),
-    "location" to "Edmonton, Alberta, Canada"
-)
+object Tarun {
+    val education = "Computer Science @ MacEwan University"
+    val location = "Edmonton, Alberta, Canada"
+
+    val languages = listOf("Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL")
+
+    object Stack {
+        val mobile   = listOf("Android", "Jetpack Compose")
+        val backend  = listOf("REST APIs", "Supabase", "PostgreSQL")
+        val security = listOf("Authentication", "DNS", "TLS", "RBAC")
+        val testing  = listOf("pytest", "Automated testing")
+    }
+
+    val interests = listOf("Secure systems", "Cloud infrastructure", "Automation")
+    val currentProject = "DomainGuard"
+
+    fun connect() = "Always open to collaborating and learning something new."
+}
 ```
 
 I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
