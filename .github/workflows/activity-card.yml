@@ -1,0 +1,57 @@
+name: Refresh GitHub activity card
+on:
+  schedule:
+    - cron: '41 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, feature/local-activity-card]
+    paths:
+      - '.github/workflows/activity-card.yml'
+      - 'scripts/render_activity_card.py'
+      - 'scripts/test_activity_card.py'
+      - 'assets/activity.template.svg'
+      - 'README.md'
+permissions:
+  contents: read
+concurrency:
+  group: activity-card-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    outputs:
+      metrics: ${{ steps.calendar.outputs.metrics }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check live GitHub contribution data
+        id: calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/render_activity_card.py --check
+  publish:
+    if: github.repository == 'PuriiTarun/PuriiTarun' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: true
+      - name: Render current contribution card
+        env:
+          VERIFIED_METRICS: ${{ needs.verify.outputs.metrics }}
+        run: python3 scripts/render_activity_card.py --from-verified
+      - name: Publish only changed activity graphic
+        run: |
+          git add assets/activity.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh GitHub activity card"
+          git push origin HEAD:main
