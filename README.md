@@ -76,48 +76,59 @@ object Tarun {
 
 I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
 
-## 🚀 Featured projects
+## 🚀 Selected work
 
-### [DomainGuard](https://github.com/PuriiTarun/DomainGuard) — Domain security diagnostics
+<table>
+<tr>
+<td width="50%" valign="top">
 
-I built DomainGuard to help website owners understand the technical configuration behind their websites and email services without needing to be security specialists.
+<sub><b>01 / PERSONAL PROJECT</b></sub>
 
-[![Python](https://img.shields.io/badge/Python-263b50?style=flat-square&logo=python&logoColor=white)](https://github.com/PuriiTarun/DomainGuard)
-![JavaScript](https://img.shields.io/badge/JavaScript-263b50?style=flat-square&logo=javascript&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-263b50?style=flat-square&logo=pytest&logoColor=white)
+<h3><a href="https://github.com/PuriiTarun/DomainGuard">DomainGuard ↗</a></h3>
 
-<a href="https://github.com/PuriiTarun/DomainGuard">
-  <img src="https://raw.githubusercontent.com/PuriiTarun/DomainGuard/main/docs/readme/website-preview.webp" alt="DomainGuard web interface with illustrative example report" width="100%">
-</a>
+**Making domain security easier to understand.**
 
-- Built a Python assessment engine, CLI, local API and web interface for DNS, email configuration, HTTPS/TLS and HTTP security headers.
-- Implemented input validation, network address screening, verified TLS connections and structured reporting with practical action plans.
-- Published a hosted DNS and email diagnostic tool; the full assessment engine runs locally.
+A Python diagnostic engine, CLI and web application that turns DNS, email and website configuration checks into readable reports and practical action plans.
 
-| Python tests | JavaScript tests | Python coverage |
-| :---: | :---: | :---: |
-| **317 passed** | **65 passed** | **92%** |
+<sub>PYTHON · JAVASCRIPT · DNS · TLS</sub>
 
-<sub>Verification baseline: November 27, 2026. Two Linux-specific Python tests were skipped on Windows. See the repository for methodology and current results.</sub>
+<br>
 
-**[View source ↗](https://github.com/PuriiTarun/DomainGuard)** · **[Try the hosted tool ↗](https://domainguard-check.vercel.app/)**
+**382 passing tests · 92% Python coverage**
 
-### DeferWiz — Android exam deferral platform
+<sub>Documented verification baseline: November 27, 2026.</sub>
 
-A university team project designed to simplify how students submit exam deferrals and how faculty and administrators manage them.
+<br>
 
-![Kotlin](https://img.shields.io/badge/Kotlin-263b50?style=flat-square&logo=kotlin&logoColor=white)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-263b50?style=flat-square&logo=jetpackcompose&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-263b50?style=flat-square&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-263b50?style=flat-square&logo=postgresql&logoColor=white)
+<a href="https://github.com/PuriiTarun/DomainGuard"><img src="https://img.shields.io/badge/Source_code-263b50?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View DomainGuard source code"></a>
+<a href="https://domainguard-check.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-237b83?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Try hosted DNS and email checks"></a>
 
-- Developed Android interfaces and workflows for students, faculty and administrators.
-- Worked on TOTP-based two-factor authentication, role-based access, database integration and real-time updates.
-- Contributed to application testing, debugging and accessibility.
+</td>
+<td width="50%" valign="top">
 
-**2nd place out of 32 teams** — MacEwan University software engineering competition.
+<sub><b>02 / UNIVERSITY TEAM PROJECT</b></sub>
 
-<sub>Academic team project; no public source link is currently listed.</sub>
+<h3>DeferWiz</h3>
+
+**Simplifying academic exam deferrals.**
+
+A native Android platform for students, faculty and administrators, featuring role-based workflows, two-factor authentication and real-time request updates.
+
+<sub>KOTLIN · JETPACK COMPOSE · SUPABASE · POSTGRESQL</sub>
+
+<br>
+
+**2nd place out of 32 teams**
+
+<sub>MacEwan University software engineering competition.</sub>
+
+<br>
+
+<sub>Academic project · No public source link listed</sub>
+
+</td>
+</tr>
+</table>
 
 ## 🧰 My toolbox
 
