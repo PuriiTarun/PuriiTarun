@@ -1,5 +1,4 @@
 import unittest
-import xml.etree.ElementTree as ET
 
 from check_profile_security import validate_svg
 from render_domainguard_card import render

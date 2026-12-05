@@ -1,6 +1,6 @@
 """Reject unsafe SVG features and direct email exposure in the profile README."""
 import re
-import xml.etree.ElementTree as ET
+from defusedxml import ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -11,7 +11,9 @@ BLOCKED_ANIMATED_ATTRIBUTES = {"href", "src", "style", "xlink:href"}
 def validate_svg(source):
     if re.search(r"<!\s*(?:DOCTYPE|ENTITY)", source, re.I):
         raise ValueError("DTD or entity declaration in SVG")
-    root = ET.fromstring(source)
+    if len(source.encode('utf-8')) > 2_000_000:
+        raise ValueError("SVG exceeds validation size limit")
+    root = ET.fromstring(source, forbid_dtd=True, forbid_entities=True, forbid_external=True)
     if root.tag != SVG_NS + "svg":
         raise ValueError("Expected SVG root")
     for element in root.iter():
