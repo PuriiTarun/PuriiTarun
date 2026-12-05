@@ -4,8 +4,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/purit/"><img height="26" src="https://img.shields.io/badge/LinkedIn-0e76a8?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"></a>
-  &nbsp;
-  <a href="mailto:tarun1puri@gmail.com"><img height="26" src="https://img.shields.io/badge/Email-263b50?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Send me an email"></a>
 </p>
 
 <p align="center">
@@ -55,7 +53,7 @@ A Python-powered diagnostic tool for DNS, website and email security configurati
 
 [**Source code**](https://github.com/PuriiTarun/DomainGuard) · [**Live demo**](https://domainguard-check.vercel.app/) (DNS and email checks)
 
-<sub>Verification: [GitHub Actions](https://github.com/PuriiTarun/PuriiTarun/actions/workflows/domainguard-card.yml). Initial baseline: November 27, 2026.</sub>
+<sub>Verification: [GitHub Actions](https://github.com/PuriiTarun/PuriiTarun/actions/workflows/domainguard-card.yml). The card is refreshed automatically.</sub>
 
 ### DeferWiz · Android exam deferral platform
 
@@ -103,7 +101,7 @@ A native Android team project that simplifies academic exam deferrals, with role
 <p align="center">
   <strong>Let's connect.</strong><br>
   I'm always open to collaborating on interesting software and security projects.<br>
-  <a href="https://www.linkedin.com/in/purit/">LinkedIn</a> · <a href="mailto:tarun1puri@gmail.com">Email</a>
+  <a href="https://www.linkedin.com/in/purit/">LinkedIn</a>
 </p>
 
 <!-- Design inspiration: CyrisXD/CyrisXD, Thaiane/Thaiane, anmol098/anmol098, ddroid/ddroid. Original banner and profile content. -->

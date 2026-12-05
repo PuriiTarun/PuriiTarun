@@ -1,0 +1,53 @@
+name: Profile security checks
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main, security/profile-hardening]
+  workflow_dispatch:
+  schedule:
+    - cron: '37 4 * * 1'
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan full Git history and tracked content with Gitleaks
+        shell: bash
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/gitleaks_8.30.1_linux_x64.tar.gz"
+          curl --proto '=https' --proto-redir '=https' --tlsv1.2 --fail --silent --show-error --location --retry 3 \
+            https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz -o "$archive"
+          printf '%s  %s\n' '551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb' "$archive" | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/gitleaks-bin"
+          tar -xzf "$archive" -C "$RUNNER_TEMP/gitleaks-bin" gitleaks
+          "$RUNNER_TEMP/gitleaks-bin/gitleaks" git --redact=100 --no-banner --log-opts="--all" .
+          "$RUNNER_TEMP/gitleaks-bin/gitleaks" dir --redact=100 --no-banner .
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Install pinned security tools
+        run: python -m pip install --disable-pip-version-check -r requirements-security.txt
+      - name: Unit tests and static SVG validation
+        run: |
+          python -m unittest discover -s scripts -v
+          python scripts/check_profile_security.py
+      - name: Bandit static analysis
+        run: |
+          python -m bandit -r scripts --exclude scripts/test_globe.py,scripts/test_profile_security.py -ll -ii
+      - name: Audit security tool dependencies
+        run: python -m pip_audit --local
+      - name: Validate GitHub Actions workflows
+        run: |
+          go install github.com/rhysd/actionlint/cmd/actionlint@v1.7.11
+          "$(go env GOPATH)/bin/actionlint"
