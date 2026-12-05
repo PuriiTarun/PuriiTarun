@@ -215,13 +215,31 @@ def render(metrics, template=None):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--check", action="store_true", help="Verify data and render without publishing")
+    parser.add_argument("--from-verified", action="store_true", help="Render verified workflow metrics only")
     args = parser.parse_args()
-    today = dt.datetime.now(dt.timezone.utc).date()
-    days,source = collect(today, os.environ.get("GH_TOKEN"))
-    metrics = stats(days,today)
+    if args.from_verified:
+        metrics = json.loads(os.environ["VERIFIED_METRICS"])
+        if not isinstance(metrics, dict) or set(metrics) != {"total","first","current","current_start","current_end","longest","longest_start","longest_end","today","last_year"}:
+            raise ValueError("Invalid verified metrics")
+        for key in ("total","current","longest","last_year"):
+            if type(metrics[key]) is not int or not 0 <= metrics[key] <= 100_000_000:
+                raise ValueError("Invalid verified count")
+        for key in ("first","current_start","current_end","longest_start","longest_end","today"):
+            if not isinstance(metrics[key], str) or dt.date.fromisoformat(metrics[key]).isoformat() != metrics[key]:
+                raise ValueError("Invalid verified date")
+        if metrics["today"] != dt.datetime.now(dt.timezone.utc).date().isoformat() or not 0 <= metrics["current"] <= metrics["longest"] <= metrics["total"] or not 0 <= metrics["last_year"] <= metrics["total"]:
+            raise ValueError("Inconsistent or stale verified metrics")
+        source = "Verified read-only job"
+    else:
+        today = dt.datetime.now(dt.timezone.utc).date()
+        days,source = collect(today, os.environ.get("GH_TOKEN"))
+        metrics = stats(days,today)
     svg = render(metrics)
     print("Activity data source:", source)
     print("ACTIVITY_METRICS="+json.dumps(metrics,sort_keys=True))
+    if args.check and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as out:
+            out.write("metrics="+json.dumps(metrics,sort_keys=True,separators=(",",":"))+"\n")
     if not args.check:
         OUTPUT.write_text(svg,encoding="utf-8")
 

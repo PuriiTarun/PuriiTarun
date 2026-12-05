@@ -88,7 +88,7 @@ A native Android team project that simplifies academic exam deferrals, with role
 
 <p align="center">
   <a href="https://github.com/PuriiTarun">
-    <img src="https://streak-stats.demolab.com/?user=PuriiTarun&amp;theme=dark&amp;background=101827&amp;border=34485e&amp;ring=65d5f4&amp;fire=59e4b0&amp;currStreakLabel=78e2c0&amp;sideLabels=b6c7db&amp;dates=a4b5c8&amp;currStreakNum=f0f6fc&amp;sideNums=f0f6fc&amp;stroke=34485e" alt="GitHub contribution streak" width="490">
+    <img src="./assets/activity.svg" alt="GitHub contribution streak" width="490">
   </a>
 </p>
 

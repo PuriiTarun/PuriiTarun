@@ -20,11 +20,14 @@ jobs:
   verify:
     runs-on: ubuntu-latest
     timeout-minutes: 8
+    outputs:
+      metrics: ${{ steps.calendar.outputs.metrics }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
       - name: Check live GitHub contribution data
+        id: calendar
         env:
           GH_TOKEN: ${{ github.token }}
         run: python3 scripts/render_activity_card.py --check
@@ -41,7 +44,9 @@ jobs:
           ref: main
           persist-credentials: true
       - name: Render current contribution card
-        run: python3 scripts/render_activity_card.py
+        env:
+          VERIFIED_METRICS: ${{ needs.verify.outputs.metrics }}
+        run: python3 scripts/render_activity_card.py --from-verified
       - name: Publish only changed activity graphic
         run: |
           git add assets/activity.svg
