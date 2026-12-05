@@ -76,59 +76,33 @@ object Tarun {
 
 I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
 
-## 🚀 Selected work
+## 🚀 What I've built
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [DomainGuard](https://github.com/PuriiTarun/DomainGuard) · Domain security diagnostics
 
-<sub><b>01 / PERSONAL PROJECT</b></sub>
+<a href="https://github.com/PuriiTarun/DomainGuard"><img align="right" width="195" src="./assets/projects/domainguard.svg" alt="382 passing tests and 92% Python coverage, November 27, 2026"></a>
 
-<h3><a href="https://github.com/PuriiTarun/DomainGuard">DomainGuard ↗</a></h3>
+A Python-powered tool that makes domain, website and email configuration easier to understand. It provides DNS and security observations through a CLI and web interface, turning technical findings into actionable reports.
 
-**Making domain security easier to understand.**
+**Built with:** Python, JavaScript, HTML/CSS, pytest, DNS and TLS.
 
-A Python diagnostic engine, CLI and web application that turns DNS, email and website configuration checks into readable reports and practical action plans.
+[**Source code**](https://github.com/PuriiTarun/DomainGuard) · [**Try it online ↗**](https://domainguard-check.vercel.app/)
 
-<sub>PYTHON · JAVASCRIPT · DNS · TLS</sub>
+<sub>Test baseline: November 27, 2026. Full assessment engine runs locally; hosted mode supports DNS and email checks.</sub>
 
-<br>
+<br clear="right">
 
-**382 passing tests · 92% Python coverage**
+### DeferWiz · Android exam deferral platform
 
-<sub>Documented verification baseline: November 27, 2026.</sub>
+<img align="right" width="195" src="./assets/projects/deferwiz.svg" alt="Second place out of 32 teams at the MacEwan software engineering competition">
 
-<br>
+A native Android application built as a university team project to simplify exam deferral requests. I contributed to student and faculty workflows, two-factor authentication, role-based access and real-time updates.
 
-<a href="https://github.com/PuriiTarun/DomainGuard"><img src="https://img.shields.io/badge/Source_code-263b50?style=flat-square&amp;logo=github&amp;logoColor=white" alt="View DomainGuard source code"></a>
-<a href="https://domainguard-check.vercel.app/"><img src="https://img.shields.io/badge/Live_demo-237b83?style=flat-square&amp;logo=vercel&amp;logoColor=white" alt="Try hosted DNS and email checks"></a>
+**Built with:** Kotlin, Jetpack Compose, Supabase and PostgreSQL.
 
-</td>
-<td width="50%" valign="top">
+**Recognition:** 2nd place out of 32 teams at MacEwan's software engineering competition.
 
-<sub><b>02 / UNIVERSITY TEAM PROJECT</b></sub>
-
-<h3>DeferWiz</h3>
-
-**Simplifying academic exam deferrals.**
-
-A native Android platform for students, faculty and administrators, featuring role-based workflows, two-factor authentication and real-time request updates.
-
-<sub>KOTLIN · JETPACK COMPOSE · SUPABASE · POSTGRESQL</sub>
-
-<br>
-
-**2nd place out of 32 teams**
-
-<sub>MacEwan University software engineering competition.</sub>
-
-<br>
-
-<sub>Academic project · No public source link listed</sub>
-
-</td>
-</tr>
-</table>
+<br clear="right">
 
 ## 🧰 My toolbox
 
