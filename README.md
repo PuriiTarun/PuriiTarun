@@ -14,7 +14,7 @@
   <a href="https://github.com/PuriiTarun?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPuriiTarun&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;logo=github&amp;logoColor=8cc9ef&amp;labelColor=101827&amp;color=237b83&amp;cacheSeconds=300" alt="Public repositories"></a>
 </p>
 
-## Hi there 👋
+## Hi there
 
 I'm a Computer Science student at **MacEwan University** in Edmonton, Alberta, specializing in System and Information Security with a minor in Cybersecurity Studies.
 
@@ -26,57 +26,24 @@ Outside of university, I'm the founder of **Vealth Media**, where I lead digital
 
 ```kotlin
 object Tarun {
-    val name = "Tarun Puri"
-    val location = "Edmonton, Alberta, Canada"
+    val languages = listOf("Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL")
 
-    object Education {
-        val university = "MacEwan University"
-        val degree = "BSc Computer Science"
-        val specialization = "System and Information Security"
-        val minor = "Cybersecurity Studies"
-    }
-
-    val languages = listOf("Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL", "HTML", "CSS")
-
-    object Stack {
-        val mobile   = listOf("Android", "Jetpack Compose")
-        val backend  = listOf("REST APIs", "Supabase", "PostgreSQL", "SQL Server")
-        val security = listOf("TOTP", "RBAC", "DNS", "HTTPS/TLS", "SPF", "DMARC")
-        val testing  = listOf("pytest", "JavaScript tests")
-        val tools    = listOf("Git", "GitHub", "Bash", "PowerShell")
-        val systems  = listOf("Windows", "Linux", "macOS")
-    }
-
-    val projects = mapOf(
-        "DomainGuard" to "Domain security diagnostics",
-        "DeferWiz" to "Android exam deferral platform"
+    val stack = mapOf(
+        "mobile"   to listOf("Android", "Jetpack Compose"),
+        "backend"  to listOf("REST APIs", "Supabase", "PostgreSQL"),
+        "security" to listOf("Authentication", "DNS", "TLS"),
+        "testing"  to listOf("pytest", "Automated testing")
     )
 
-    val experience = mapOf(
-        "Vealth Media" to "Founder & Creative Director",
-        "Freelance" to "Python bots and automation"
-    )
-
-    val credentials = listOf(
-        "Oracle Cloud Infrastructure Architect Associate",
-        "Microsoft Applied Skills: Entra identities and access",
-        "Cisco Junior Cybersecurity Analyst Career Path",
-        "Fortinet NSE 1"
-    )
-
-    val currentlyBuilding = "DomainGuard"
-    val interests = listOf("Secure software", "Android", "Networking", "Automation")
+    val building = "DomainGuard"
+    val interests = listOf("Secure software", "Networking", "Automation")
     val learning = listOf("Cloud infrastructure", "Identity and access management")
-    val openTo = listOf("Internships", "Junior software roles", "Cybersecurity", "QA", "Technical support")
-    val workLocation = listOf("Edmonton", "Remote within Canada")
-
-    fun connect() = "Let's build something useful."
 }
 ```
 
 I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
 
-## 🚀 What I've built
+## What I've built
 
 ### [DomainGuard](https://github.com/PuriiTarun/DomainGuard) · Domain security diagnostics
 
@@ -104,7 +71,7 @@ A native Android application built as a university team project to simplify exam
 
 <br clear="right">
 
-## 🧰 My toolbox
+## My toolbox
 
 **Programming languages**
 
@@ -122,7 +89,7 @@ A native Android application built as a university team project to simplify exam
 | Testing & automation | pytest, JavaScript tests, Bash, PowerShell, Git |
 | Systems & cloud learning | Windows, Linux, macOS, Oracle Cloud Infrastructure, Microsoft Entra |
 
-## 🎓 Certifications & learning
+## Certifications & learning
 
 | Credential | Issuer |
 | :--- | :--- |
@@ -131,7 +98,7 @@ A native Android application built as a university team project to simplify exam
 | Junior Cybersecurity Analyst Career Path | Cisco Networking Academy |
 | NSE 1 | Fortinet |
 
-## 📊 GitHub activity
+## GitHub activity
 
 <p align="center">
   <a href="https://github.com/PuriiTarun">
