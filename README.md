@@ -3,10 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/purit/"><img src="https://img.shields.io/badge/LinkedIn-Connect-1373b7?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:tarun1puri@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-263b50?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://github.com/PuriiTarun?tab=followers"><img src="https://img.shields.io/github/followers/PuriiTarun?label=Followers&style=for-the-badge&logo=github&color=237b83" alt="GitHub followers"></a>
-  <a href="https://github.com/PuriiTarun?tab=repositories"><img src="https://img.shields.io/github/stars/PuriiTarun?style=for-the-badge&logo=github&color=237b83&label=Stars" alt="GitHub stars"></a>
+  <a href="https://www.linkedin.com/in/purit/"><img height="26" src="https://img.shields.io/badge/LinkedIn-0e76a8?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"></a>
+  &nbsp;
+  <a href="mailto:tarun1puri@gmail.com"><img height="26" src="https://img.shields.io/badge/Email-263b50?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Send me an email"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/PuriiTarun?tab=followers"><img src="https://img.shields.io/github/followers/PuriiTarun?style=flat-square&amp;logo=github&amp;logoColor=8cc9ef&amp;label=Followers&amp;labelColor=101827&amp;color=237b83&amp;cacheSeconds=300" alt="GitHub followers"></a>
+  <a href="https://github.com/PuriiTarun?tab=repositories"><img src="https://img.shields.io/github/stars/PuriiTarun?style=flat-square&amp;logo=github&amp;logoColor=8cc9ef&amp;label=Stars%20earned&amp;labelColor=101827&amp;color=237b83&amp;cacheSeconds=300" alt="GitHub stars earned"></a>
+  <a href="https://github.com/PuriiTarun?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FPuriiTarun&amp;query=%24.public_repos&amp;label=Public%20repos&amp;style=flat-square&amp;logo=github&amp;logoColor=8cc9ef&amp;labelColor=101827&amp;color=237b83&amp;cacheSeconds=300" alt="Public repositories"></a>
 </p>
 
 ## Hi there 👋
