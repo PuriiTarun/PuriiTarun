@@ -26,3 +26,7 @@ live traffic, private infrastructure, or actual network telemetry.
 Shields.io, Skill Icons, GitHub Streak Stats, GitHub, and LinkedIn retain
 their respective terms and marks. This repository does not redistribute or
 relicense those services. Profile design inspiration is credited in README.md.
+
+## Activity card
+
+The activity card SVG template is adapted from [GitHub Readme Streak Stats](https://github.com/DenverCoder1/github-readme-streak-stats/tree/74c6ece2c615b8efbbee6f39be302c74749eae45) by Jonah Lawrence, under the MIT license. The original license is retained in [licenses/streak-stats-MIT.txt](licenses/streak-stats-MIT.txt). The profile's existing palette, geometry, text and animation are preserved. Metrics are retrieved from GitHub directly; the card reflects contribution visibility available to the data source.
