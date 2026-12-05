@@ -47,7 +47,7 @@ I'm open to internships and junior opportunities in software development, cybers
 
 ### [DomainGuard](https://github.com/PuriiTarun/DomainGuard) · Domain security diagnostics
 
-<a href="https://github.com/PuriiTarun/DomainGuard"><img align="right" width="195" src="./assets/projects/domainguard.svg" alt="382 passing tests and 92% Python coverage, November 27, 2026"></a>
+<a href="https://github.com/PuriiTarun/DomainGuard"><img align="right" width="195" src="./assets/projects/domainguard.svg" alt="DomainGuard test results and Python coverage; see verification workflow"></a>
 
 A Python-powered tool that makes domain, website and email configuration easier to understand. It provides DNS and security observations through a CLI and web interface, turning technical findings into actionable reports.
 
@@ -55,7 +55,7 @@ A Python-powered tool that makes domain, website and email configuration easier 
 
 [**Source code**](https://github.com/PuriiTarun/DomainGuard) · [**Try it online ↗**](https://domainguard-check.vercel.app/)
 
-<sub>Test baseline: November 27, 2026. Full assessment engine runs locally; hosted mode supports DNS and email checks.</sub>
+<sub>Verification card is refreshed by GitHub Actions; the initial baseline is November 27, 2026. Full assessment engine runs locally; hosted mode supports DNS and email checks.</sub>
 
 <br clear="right">
 

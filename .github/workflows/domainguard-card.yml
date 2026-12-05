@@ -1,0 +1,102 @@
+name: Refresh DomainGuard verification card
+
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main, profile/readme-redesign]
+    paths:
+      - '.github/workflows/domainguard-card.yml'
+      - 'scripts/render_domainguard_card.py'
+      - 'assets/projects/domainguard.template.svg'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: domainguard-card-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      python_count: ${{ steps.metrics.outputs.python_count }}
+      js_count: ${{ steps.metrics.outputs.js_count }}
+      coverage: ${{ steps.metrics.outputs.coverage }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: PuriiTarun/DomainGuard
+          ref: main
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Install dependencies
+        run: |
+          python -m pip install -e '.[dev]'
+          npm ci
+      - name: Run Python tests with branch coverage
+        run: |
+          python -m coverage run --branch --source=domain_guard,main -m pytest -q --junitxml=pytest-results.xml
+          python -m coverage json -o coverage-results.json
+      - name: Run JavaScript tests
+        shell: bash
+        run: |
+          set -o pipefail
+          shopt -s nullglob
+          tests=(tests/test_*.mjs domain_guard/hosted-sdk/*.test.mjs)
+          test "${#tests[@]}" -gt 0
+          node --test --test-reporter=tap "${tests[@]}" | tee node-results.tap
+      - name: Extract verified metrics
+        id: metrics
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import re
+          import xml.etree.ElementTree as ET
+          root = ET.parse("pytest-results.xml").getroot()
+          cases = root.findall(".//testcase")
+          passed = sum(not any(c.find(t) is not None for t in ("failure", "error", "skipped")) for c in cases)
+          tap = open("node-results.tap", encoding="utf-8").read()
+          js = int(re.findall(r"^# pass (\d+)\s*$", tap, re.M)[-1])
+          coverage = float(json.load(open("coverage-results.json"))["totals"]["percent_covered"])
+          assert 0 < passed < 100000 and 0 < js < 100000 and 0 <= coverage <= 100
+          with open(os.environ["GITHUB_OUTPUT"], "a") as out:
+              out.write(f"python_count={passed}\njs_count={js}\ncoverage={coverage}\n")
+          PY
+
+  publish:
+    if: ${{ always() && !cancelled() }}
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - name: Render verification card
+        env:
+          CHECK_STATUS: ${{ needs.verify.result }}
+          PY_COUNT: ${{ needs.verify.outputs.python_count }}
+          JS_COUNT: ${{ needs.verify.outputs.js_count }}
+          COVERAGE: ${{ needs.verify.outputs.coverage }}
+        run: python3 scripts/render_domainguard_card.py
+      - name: Commit refreshed graphic
+        run: |
+          git add assets/projects/domainguard.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh DomainGuard verification card"
+          git push
