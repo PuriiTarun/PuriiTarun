@@ -13,73 +13,90 @@
 
 I'm a Computer Science student at **MacEwan University** in Edmonton, Alberta, specializing in System and Information Security with a minor in Cybersecurity Studies.
 
-I enjoy building Android applications, Python tools and software that makes technical problems easier to solve. I'm particularly interested in authentication, networking, secure application development and automated testing.
+I like building tools that make complicated technical problems easier to understand and solve. My projects range from native Android applications to Python-based security diagnostics, with an emphasis on authentication, reliable software and practical user experiences.
 
-Outside of university, I run **Vealth Media**, where I lead creative projects and work with clients on digital solutions.
+Outside of university, I'm the founder of **Vealth Media**, where I lead digital projects and work directly with clients, from understanding their requirements to delivering the finished work.
 
-### A little more about me
-
-```javascript
-const tarun = {
-  location: "Edmonton, Alberta, Canada",
-  education: "BSc Computer Science @ MacEwan University",
-  focus: ["Software development", "Cybersecurity"],
-  languages: ["Kotlin", "Python", "Java", "C#", "C", "JavaScript", "SQL"],
-  interests: ["Android", "Secure systems", "Cloud", "Automation"],
-  currentlyBuilding: "DomainGuard",
-  openTo: ["Internships", "Junior developer roles", "Cybersecurity roles",
-           "Technical support opportunities"]
-};
+```kotlin
+val tarun = mapOf(
+    "building" to "DomainGuard",
+    "interests" to listOf("Android", "Security", "Automation"),
+    "learning" to listOf("Cloud infrastructure", "Identity and access"),
+    "location" to "Edmonton, Alberta, Canada"
+)
 ```
 
-## 🚀 Selected projects
+I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
 
-| Project | What I'm building |
-| :--- | :--- |
-| **[DomainGuard](https://github.com/PuriiTarun/DomainGuard)** | A Python-powered domain diagnostic tool with a CLI and web interface for DNS, email security, HTTPS/TLS and security configuration observations. Includes structured reports, JSON exports and action plans. **[Live demo →](https://domainguard-check.vercel.app/)** |
-| **DeferWiz** | A Kotlin and Jetpack Compose Android application for managing academic exam deferrals. Built with Supabase, PostgreSQL, two-factor authentication, role-based access and real-time status updates. **2nd place out of 32 teams** at MacEwan's software engineering competition. |
+## 🚀 Featured projects
 
-<p align="center">
-  <a href="https://github.com/PuriiTarun/DomainGuard">
-    <img src="https://img.shields.io/badge/Python_tests-317_passed-23866b?style=flat-square&logo=pytest&logoColor=white" alt="317 Python tests passed">
-    <img src="https://img.shields.io/badge/JavaScript_tests-65_passed-23866b?style=flat-square&logo=javascript&logoColor=white" alt="65 JavaScript tests passed">
-    <img src="https://img.shields.io/badge/Python_coverage-92%25-23866b?style=flat-square" alt="92 percent Python coverage">
-  </a>
-</p>
+### [DomainGuard](https://github.com/PuriiTarun/DomainGuard) — Domain security diagnostics
 
-<sub>DomainGuard verification baseline: November 27, 2026. See the project README for scope and testing details.</sub>
+I built DomainGuard to help website owners understand the technical configuration behind their websites and email services without needing to be security specialists.
+
+[![Python](https://img.shields.io/badge/Python-263b50?style=flat-square&logo=python&logoColor=white)](https://github.com/PuriiTarun/DomainGuard)
+![JavaScript](https://img.shields.io/badge/JavaScript-263b50?style=flat-square&logo=javascript&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-263b50?style=flat-square&logo=pytest&logoColor=white)
+
+<a href="https://github.com/PuriiTarun/DomainGuard">
+  <img src="https://raw.githubusercontent.com/PuriiTarun/DomainGuard/main/docs/readme/website-preview.webp" alt="DomainGuard web interface with illustrative example report" width="100%">
+</a>
+
+- Built a Python assessment engine, CLI, local API and web interface for DNS, email configuration, HTTPS/TLS and HTTP security headers.
+- Implemented input validation, network address screening, verified TLS connections and structured reporting with practical action plans.
+- Published a hosted DNS and email diagnostic tool; the full assessment engine runs locally.
+
+| Python tests | JavaScript tests | Python coverage |
+| :---: | :---: | :---: |
+| **317 passed** | **65 passed** | **92%** |
+
+<sub>Verification baseline: November 27, 2026. Two Linux-specific Python tests were skipped on Windows. See the repository for methodology and current results.</sub>
+
+**[View source ↗](https://github.com/PuriiTarun/DomainGuard)** · **[Try the hosted tool ↗](https://domainguard-check.vercel.app/)**
+
+### DeferWiz — Android exam deferral platform
+
+A university team project designed to simplify how students submit exam deferrals and how faculty and administrators manage them.
+
+![Kotlin](https://img.shields.io/badge/Kotlin-263b50?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-263b50?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-263b50?style=flat-square&logo=supabase&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-263b50?style=flat-square&logo=postgresql&logoColor=white)
+
+- Developed Android interfaces and workflows for students, faculty and administrators.
+- Worked on TOTP-based two-factor authentication, role-based access, database integration and real-time updates.
+- Contributed to application testing, debugging and accessibility.
+
+**2nd place out of 32 teams** — MacEwan University software engineering competition.
+
+<sub>Academic team project; no public source link is currently listed.</sub>
 
 ## 🧰 My toolbox
 
-**Languages**
+**Programming languages**
 
-[![Python, Kotlin, Java, C sharp, C, JavaScript, HTML and CSS](https://skillicons.dev/icons?i=python,kotlin,java,cs,c,js,html,css&perline=8)](https://skillicons.dev)
+[![Kotlin, Python, Java, C sharp, C, JavaScript, HTML and CSS](https://skillicons.dev/icons?i=kotlin,python,java,cs,c,js,html,css&perline=8)](https://skillicons.dev)
 
-**Application development, databases & tools**
+**Development, databases and version control**
 
 [![Android Studio, .NET, PostgreSQL, Supabase, Git, GitHub, Visual Studio and Linux](https://skillicons.dev/icons?i=androidstudio,dotnet,postgres,supabase,git,github,visualstudio,linux&perline=8)](https://skillicons.dev)
 
-<p>
-  <img src="https://img.shields.io/badge/Jetpack_Compose-263b50?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/SQL_Server-263b50?style=flat-square" alt="SQL Server">
-  <img src="https://img.shields.io/badge/pytest-263b50?style=flat-square&logo=pytest&logoColor=white" alt="pytest">
-  <img src="https://img.shields.io/badge/REST_APIs-263b50?style=flat-square" alt="REST APIs">
-  <img src="https://img.shields.io/badge/PowerShell-263b50?style=flat-square" alt="PowerShell">
-  <img src="https://img.shields.io/badge/Bash-263b50?style=flat-square&logo=gnubash&logoColor=white" alt="Bash">
-</p>
-
-<details>
-<summary><b>More about my technical interests</b></summary>
-
-| Area | Experience and learning |
+| Area | Technologies and concepts |
 | :--- | :--- |
-| Application security | TOTP-based two-factor authentication, sessions, role-based access |
-| Networking | DNS records, HTTPS/TLS, SPF and DMARC configuration checks |
-| Software quality | Automated testing, debugging, validation and error handling |
-| Cloud and identity | Oracle Cloud Infrastructure and Microsoft Entra hands-on learning |
-| Systems | Windows, Linux and macOS |
+| Mobile development | Kotlin, Jetpack Compose, Android navigation and state management |
+| Backend & data | Python, REST APIs, SQL, PostgreSQL, SQL Server, Supabase |
+| Security & networking | TOTP, role-based access, DNS, TLS, SPF, DMARC |
+| Testing & automation | pytest, JavaScript tests, Bash, PowerShell, Git |
+| Systems & cloud learning | Windows, Linux, macOS, Oracle Cloud Infrastructure, Microsoft Entra |
 
-</details>
+## 🎓 Certifications & learning
+
+| Credential | Issuer |
+| :--- | :--- |
+| Oracle Cloud Infrastructure Architect Associate | Oracle |
+| Applied Skills — Microsoft Entra identities and access | Microsoft |
+| Junior Cybersecurity Analyst Career Path | Cisco Networking Academy |
+| NSE 1 | Fortinet |
 
 ## 📊 GitHub activity
 
@@ -97,18 +114,10 @@ const tarun = {
 
 <sub>Contribution graphics reflect data available to their providers, not proficiency or total time spent coding.</sub>
 
-## 🎓 Certifications & learning
-
-- Oracle Cloud Infrastructure Architect Associate
-- Microsoft Applied Skills — Microsoft Entra identities and access
-- Cisco Networking Academy — Junior Cybersecurity Analyst Career Path
-- Fortinet NSE 1
-
 ---
 
 <p align="center">
-  <strong>Let's connect.</strong><br>
-  Always happy to talk about software, cybersecurity and interesting projects.<br><br>
+  Interested in building useful software, solving technical problems or collaborating on a project?<br>
   <a href="https://www.linkedin.com/in/purit/">LinkedIn</a> ·
   <a href="mailto:tarun1puri@gmail.com">Email</a> ·
   <a href="https://github.com/PuriiTarun?tab=repositories">Repositories</a>
