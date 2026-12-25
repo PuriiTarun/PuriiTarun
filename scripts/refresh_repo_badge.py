@@ -31,7 +31,7 @@ def main():
     headers = {"Accept": "application/vnd.github+json", "User-Agent": "PuriiTarun-profile-badge"}
     if os.getenv("GH_TOKEN"):
         headers["Authorization"] = "Bearer " + os.environ["GH_TOKEN"]
-    with urlopen(Request(API, headers=headers), timeout=15) as response:
+    with urlopen(Request(API, headers=headers), timeout=15) as response:  # nosec B310 - fixed HTTPS API endpoint
         result = json.load(response)
     svg = render(result["public_repos"])
     from defusedxml import ElementTree as ET
