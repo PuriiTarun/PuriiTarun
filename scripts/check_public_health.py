@@ -2,7 +2,7 @@
 from pathlib import Path
 from urllib.request import Request, urlopen
 import re
-import xml.etree.ElementTree as ET
+from defusedxml import ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 README = (ROOT / "README.md").read_text(encoding="utf-8")
@@ -26,7 +26,7 @@ def main():
         "https://domainguard-check.vercel.app/",
         headers={"User-Agent": "DomainGuard-profile-health-check/1.0"},
     )
-    with urlopen(request, timeout=20) as response:
+    with urlopen(request, timeout=20) as response:  # nosec B310 - fixed HTTPS URL
         if response.status != 200:
             raise AssertionError(f"Hosted DomainGuard HTTP {response.status}")
         body = response.read(400000).decode("utf-8", errors="replace")
