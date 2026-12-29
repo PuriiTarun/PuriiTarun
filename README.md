@@ -30,6 +30,7 @@ object Tarun {
         "mobile"   to listOf("Android", "Jetpack Compose"),
         "backend"  to listOf("REST APIs", "Supabase", "PostgreSQL"),
         "security" to listOf("Authentication", "DNS", "TLS"),
+        "embedded" to listOf("Embedded C", "TI CC1350", "CCS"),
         "testing"  to listOf("pytest", "Automated testing")
     )
 
@@ -76,6 +77,12 @@ A native Android team project that simplifies academic exam deferrals, with role
 [![Android Studio, .NET, PostgreSQL, Supabase, Git, GitHub, Visual Studio and Linux](https://skillicons.dev/icons?i=androidstudio,dotnet,postgres,supabase,git,github,visualstudio,linux&perline=8)](https://skillicons.dev)
 
 **Also working with:** SQL, SQL Server, pytest, Bash and PowerShell.
+
+### Embedded systems and wireless networking
+
+Through CMPT 464 at MacEwan University, I've worked with TI CC1350 microcontrollers using Embedded C and Code Composer Studio (CCS). The labs covered timer interrupts, USART serial communication, ADC programming, PICOS, wireless communication between devices, software-defined radio, low-power operation, state machines and multi-hop routing.
+
+This was hands-on university lab work, not professional firmware engineering experience.
 
 ## Certifications & learning
 
