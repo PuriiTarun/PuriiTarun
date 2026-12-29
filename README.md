@@ -16,7 +16,7 @@
 
 I'm a Computer Science student at **MacEwan University** in Edmonton, Alberta, specializing in System and Information Security with a minor in Cybersecurity Studies.
 
-I like building tools that make complicated technical problems easier to understand and solve. My projects range from native Android applications to Python-based security diagnostics, with an emphasis on authentication, reliable software and practical user experiences.
+I build Android applications and Python tools, with an interest in authentication, security, reliable software and usable interfaces.
 
 Outside of university, I'm the founder of **Vealth Media**, where I lead digital projects and work directly with clients, from understanding their requirements to delivering the finished work.
 
@@ -34,7 +34,7 @@ object Tarun {
         "testing"  to listOf("pytest", "Automated testing")
     )
 
-    val building = "DomainGuard"
+    val building = "Roleline (in development)"
     val interests = listOf("Secure software", "Networking", "Automation")
     val learning = listOf("Cloud infrastructure", "Identity and access management")
 }
@@ -43,6 +43,18 @@ object Tarun {
 I'm open to internships and junior opportunities in software development, cybersecurity, QA and technical support in Edmonton or remotely within Canada.
 
 ## What I've built
+
+### [DeferWiz](https://github.com/PuriiTarun/DeferWiz-Case-Study) · Android exam deferral platform
+
+<a href="https://github.com/PuriiTarun/DeferWiz-Case-Study"><img align="right" width="195" src="./assets/projects/deferwiz.svg" alt="DeferWiz team project, second place among 32 teams"></a>
+
+A native Android application developed by a four-person team to manage exam deferral requests, faculty review, scheduling and attendance. I developed a substantial portion of the app, including interface work, authentication, accessibility and backend integration.
+
+**Built with:** Kotlin, Jetpack Compose, Supabase and PostgreSQL.
+
+**Recognition:** Second place in the April 2026 Software Engineering Competition (Android Applications Development). My certificate was signed by the chair of the IEEE Northern Canada Section Computer Society & Communications Society Joint Chapter. Our team reported 32 participating teams.
+
+[**Read the case study**](https://github.com/PuriiTarun/DeferWiz-Case-Study) · [**My engineering contributions**](https://github.com/PuriiTarun/DeferWiz-Case-Study/blob/main/docs/CONTRIBUTIONS.md)
 
 ### [DomainGuard](https://github.com/PuriiTarun/DomainGuard) · Domain security diagnostics
 
@@ -55,16 +67,6 @@ A Python-powered diagnostic tool for DNS, website and email security configurati
 [**Source code**](https://github.com/PuriiTarun/DomainGuard) · [**Live demo**](https://domainguard-check.vercel.app/) (DNS and email checks)
 
 <sub>Verification: [GitHub Actions](https://github.com/PuriiTarun/PuriiTarun/actions/workflows/domainguard-card.yml). The card is refreshed automatically.</sub>
-
-### DeferWiz · Android exam deferral platform
-
-<img align="right" width="195" src="./assets/projects/deferwiz.svg" alt="Second place out of 32 teams at the MacEwan software engineering competition">
-
-A native Android team project that simplifies academic exam deferrals, with role-based workflows, two-factor authentication and real-time updates.
-
-**Built with:** Kotlin, Jetpack Compose, Supabase and PostgreSQL.
-
-**Recognition:** 2nd of 32 teams at MacEwan's software engineering competition.
 
 ## My toolbox
 
